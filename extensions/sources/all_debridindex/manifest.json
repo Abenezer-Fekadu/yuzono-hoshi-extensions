@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_debridindex",
+  "name": "Debrid Index",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "all",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.debridindex v16.3 (https://torrentio.strem.fun). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "torrentio.strem.fun"
+  ],
+  "minRequestIntervalMs": 500
+}

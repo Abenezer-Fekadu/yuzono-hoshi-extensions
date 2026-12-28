@@ -1,0 +1,5807 @@
+{
+  "name": "Yuzono Anime (Hoshi format)",
+  "extensions": [
+    {
+      "manifest": {
+        "id": "all_animeonsen",
+        "name": "AnimeOnsen",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.animeonsen v16.12 (https://www.animeonsen.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.animeonsen.xyz"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_animeonsen.js",
+      "sha256": "1b1398096a2a26eee377e3b2837bb0832d2769b0211783300c67612157947560"
+    },
+    {
+      "manifest": {
+        "id": "all_animexin",
+        "name": "AnimeXin",
+        "version": 37,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.animexin v16.37 (https://animexin.dev). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animexin.dev"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_animexin.js",
+      "sha256": "85573de4f687cffc08031d996ebf34b70492ff0feb3cc139c1248ece4cfa665c"
+    },
+    {
+      "manifest": {
+        "id": "all_anipm",
+        "name": "AniPM",
+        "version": 13,
+        "apiVersion": 1,
+        "language": "all",
+        "languages": [
+          "all",
+          "en",
+          "fr",
+          "zh",
+          "es",
+          "de",
+          "pt",
+          "it",
+          "th",
+          "hi",
+          "ko",
+          "ru",
+          "pl",
+          "id",
+          "tr",
+          "ar",
+          "hu",
+          "ta",
+          "te",
+          "vi",
+          "cs",
+          "fi",
+          "sv",
+          "no",
+          "nl",
+          "da",
+          "ca",
+          "tl",
+          "el",
+          "uk",
+          "he",
+          "ro",
+          "ms",
+          "jv",
+          "hr",
+          "eu",
+          "gl",
+          "ku",
+          "sk",
+          "af",
+          "ak",
+          "br",
+          "ch",
+          "cr",
+          "ha",
+          "ml",
+          "fa"
+        ],
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.anipm v16.13 (https://anipm.pk). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anipm.pk"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_anipm.js",
+      "sha256": "6f018f367f7df65c5f27d6dd90e8b7df4121310a00853cb5dd1517d37f132948"
+    },
+    {
+      "manifest": {
+        "id": "all_anizone",
+        "name": "AniZone",
+        "version": 17,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.anizone v16.17 (https://anizone.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anizone.to"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_anizone.js",
+      "sha256": "e479a879bd80470227ad9d8b03af1ab521671c9b461e6bdd35f9b2ae2c37e2f6"
+    },
+    {
+      "manifest": {
+        "id": "all_castletv",
+        "name": "Castle TV",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.castletv v16.3 (https://api.hlowb.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "api.hlowb.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_castletv.js",
+      "sha256": "36af1d9ea8be8cde52cea199aeb9c5fe1ab559fd56f858b4abd811f228636e16"
+    },
+    {
+      "manifest": {
+        "id": "all_chineseanime",
+        "name": "ChineseAnime",
+        "version": 43,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.chineseanime v16.43 (https://chineseanime.in). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "chineseanime.in"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_chineseanime.js",
+      "sha256": "3b8938d772dc10ea7f8e15edc3e2029225538491c786abaa2a151d49434d3a32"
+    },
+    {
+      "manifest": {
+        "id": "all_debridindex",
+        "name": "Debrid Index",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.debridindex v16.3 (https://torrentio.strem.fun). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "D",
+        "hosts": [
+          "torrentio.strem.fun"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_debridindex.js",
+      "sha256": "f3c52a6041fb4d60ca5c960c6fb074732ec82f0704ab2bcf7b8b8abc1be91e71"
+    },
+    {
+      "manifest": {
+        "id": "all_fourkhdhub",
+        "name": "4KHDHub",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.fourkhdhub v16.3 (https://4khdhub.one). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "4",
+        "hosts": [
+          "4khdhub.one"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_fourkhdhub.js",
+      "sha256": "08bb738dec71189a4502b94ebacb2abbd66eb568802e6329813d6176f14fdd4e"
+    },
+    {
+      "manifest": {
+        "id": "all_googledrive",
+        "name": "Google Drive",
+        "version": 20,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.googledrive v16.20 (https://drive.google.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "G",
+        "hosts": [
+          "drive.google.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_googledrive.js",
+      "sha256": "9af3be54f41dcbeb7082b3cd57cea48b4904ba1cae397b6509611106b20057a9"
+    },
+    {
+      "manifest": {
+        "id": "all_googledriveindex",
+        "name": "GoogleDriveIndex",
+        "version": 10,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.googledriveindex v16.10. Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "G",
+        "hosts": [],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_googledriveindex.js",
+      "sha256": "f4420f6fca46fc5e335b82aa73d0f1c6f592989bae274b1314cfe2ef4e82dc52"
+    },
+    {
+      "manifest": {
+        "id": "all_hentaitorrent",
+        "name": "Hentai Torrent (Torrent)",
+        "version": 8,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.hentaitorrent v16.8 (https://www.hentaitorrents.com) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "www.hentaitorrents.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_hentaitorrent.js",
+      "sha256": "0b9aefe4a8c1552ea6634bb20dcb936809df41135332098b83dbb80825ab3417"
+    },
+    {
+      "manifest": {
+        "id": "all_jable",
+        "name": "Jable",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "all",
+        "languages": [
+          "zh",
+          "en",
+          "ja"
+        ],
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.jable v16.5 (https://jable.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "J",
+        "hosts": [
+          "jable.tv"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_jable.js",
+      "sha256": "5825a11899bfcbea18b120fe486578c70f1bd06fdda23644133685197424ba56"
+    },
+    {
+      "manifest": {
+        "id": "all_javgg",
+        "name": "JavGG",
+        "version": 31,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.javgg v16.31 (https://javgg.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "J",
+        "hosts": [
+          "javgg.net"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_javgg.js",
+      "sha256": "601c0cd52d68972019dd2dad861d22b9e1784f8bd600fdbd6beea0ce45d835dd"
+    },
+    {
+      "manifest": {
+        "id": "all_javguru",
+        "name": "Jav Guru",
+        "version": 55,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.javguru v16.55 (https://jav.guru). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "J",
+        "hosts": [
+          "jav.guru"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_javguru.js",
+      "sha256": "b9436a28fafc0e94aaf8f7a9c2fcbef69acdad4f4068ed31a9ef214b20556cd8"
+    },
+    {
+      "manifest": {
+        "id": "all_jellyfin",
+        "name": "Jellyfin",
+        "version": 35,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.jellyfin v16.35. Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "J",
+        "hosts": [],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_jellyfin.js",
+      "sha256": "1873aea53b682fce70e176715ecb2b2d56a151b4efdac05f373830d5fa2531f3"
+    },
+    {
+      "manifest": {
+        "id": "all_kartoons",
+        "name": "Kartoons",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.kartoons v16.4 (https://kartoons.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "K",
+        "hosts": [
+          "kartoons.to"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_kartoons.js",
+      "sha256": "333f6b350a46faad4e492dfa07c0d4f962f42f41139b03032037c2ef1c7c8605"
+    },
+    {
+      "manifest": {
+        "id": "all_lmanime",
+        "name": "LMAnime",
+        "version": 36,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.lmanime v16.36 (https://lmanime.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "L",
+        "hosts": [
+          "lmanime.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_lmanime.js",
+      "sha256": "566b485d692a536c055338daa8c6afb60bd269b9303572fe089ba8bf603a31d0"
+    },
+    {
+      "manifest": {
+        "id": "all_missav",
+        "name": "MissAV",
+        "version": 35,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.missav v16.35 (https://missav.live). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "missav.live"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_missav.js",
+      "sha256": "a5b9602c30007eac194eb0e7a7ae58e5248502f7353aca10939f877d30f33265"
+    },
+    {
+      "manifest": {
+        "id": "all_movy",
+        "name": "Movy",
+        "version": 6,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.movy v16.6 (https://www.movy.sx). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "www.movy.sx"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_movy.js",
+      "sha256": "4b6337a8213187e04eb1bfecddf62fd8898b6171337a726c492e39e57bb3d455"
+    },
+    {
+      "manifest": {
+        "id": "all_myreadingmanga",
+        "name": "MyReadingManga",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "all",
+        "languages": [
+          "ar",
+          "id",
+          "bg",
+          "zh-hk",
+          "zh",
+          "zh-tw",
+          "cs",
+          "da",
+          "en",
+          "fil",
+          "fi",
+          "nl",
+          "fr",
+          "de",
+          "el",
+          "he",
+          "hi",
+          "hu",
+          "it",
+          "ja",
+          "ko",
+          "ms",
+          "no",
+          "pl",
+          "pt-br",
+          "ro",
+          "ru",
+          "es",
+          "sv",
+          "th",
+          "tr",
+          "vi"
+        ],
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.myreadingmanga v16.5 (https://myreadingmanga.info). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "myreadingmanga.info"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_myreadingmanga.js",
+      "sha256": "8027654caa95d8b28b13f37ee9a6e020f7ceaf2ff89bd99033e55aaf55f42098"
+    },
+    {
+      "manifest": {
+        "id": "all_netmirror",
+        "name": "NetMirror",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.netmirror v16.3 (https://net89.cc/mobile). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "N",
+        "hosts": [
+          "net89.cc"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_netmirror.js",
+      "sha256": "4410a68334441e850e8b99dc2cf8d61ec34ca8511577ac3711d0b6cc719397f5"
+    },
+    {
+      "manifest": {
+        "id": "all_netmovie",
+        "name": "NetMovie",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.netmovie v16.2 (https://pc.netmovie.site). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "N",
+        "hosts": [
+          "pc.netmovie.site"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_netmovie.js",
+      "sha256": "308566f01dd4b5af20579efe27f7b12b5af95dc4a8bc2ecaaa06060fd9e172ea"
+    },
+    {
+      "manifest": {
+        "id": "all_newgrounds",
+        "name": "Newgrounds",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.newgrounds v16.4 (https://www.newgrounds.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "N",
+        "hosts": [
+          "www.newgrounds.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_newgrounds.js",
+      "sha256": "c55cd70eebeffeba0b3b72de5cad5e81498151dca2a468e69a2b0c45c5e09a20"
+    },
+    {
+      "manifest": {
+        "id": "all_nyaatorrent",
+        "name": "Nyaa (Torrent)",
+        "version": 9,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.nyaatorrent v16.9 (https://nyaa.si) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "N",
+        "hosts": [
+          "nyaa.si",
+          "sukebei.nyaa.si"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_nyaatorrent.js",
+      "sha256": "fbd512e79394ff7f6602a41106d554e8a0657b7e9c65d0775930fd4e1783c224"
+    },
+    {
+      "manifest": {
+        "id": "all_ptorrent",
+        "name": "PTorrent (Torrent)",
+        "version": 8,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.ptorrent v16.8 (https://www.ptorrents.com) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "P",
+        "hosts": [
+          "www.ptorrents.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_ptorrent.js",
+      "sha256": "1a5927045d7092f21ad73e3513eb0116a8de6d60222e787d9ef73bc8017b4fa9"
+    },
+    {
+      "manifest": {
+        "id": "all_rouvideo",
+        "name": "RouVideo",
+        "version": 17,
+        "apiVersion": 1,
+        "language": "all",
+        "languages": [
+          "all",
+          "zh",
+          "en",
+          "vi"
+        ],
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.rouvideo v16.17 (https://rou.video/home). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "R",
+        "hosts": [
+          "rou.video"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_rouvideo.js",
+      "sha256": "ef4fbc8f52aa71bb164f5ed49a8dbf913ade25b6ec42c178c67aa33ec7e38b50"
+    },
+    {
+      "manifest": {
+        "id": "all_streamingcommunity",
+        "name": "StreamingCommunity",
+        "version": 27,
+        "apiVersion": 1,
+        "language": "all",
+        "languages": [
+          "en",
+          "it"
+        ],
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.streamingcommunity v16.27 (https://streamingunity.day). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "streamingunity.day"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_streamingcommunity.js",
+      "sha256": "17cea1201d52f73bcdec44942dd3ab2b0c2d937bb5dd988428081016b824f988"
+    },
+    {
+      "manifest": {
+        "id": "all_stremio",
+        "name": "Stremio",
+        "version": 15,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.stremio v16.15 (https://app.strem.io/shell-v4.4) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "app.strem.io"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_stremio.js",
+      "sha256": "64b3384d3983087135c1f44c17ab729e1f3a2ae783df92cd210ed0023c82e205"
+    },
+    {
+      "manifest": {
+        "id": "all_subsplease",
+        "name": "Subsplease",
+        "version": 9,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.subsplease v16.9 (https://subsplease.org) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "subsplease.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_subsplease.js",
+      "sha256": "2f911df0c7c234282d34d9c0a07e736edd94b7f39fd8b93045c60b3cd56c7400"
+    },
+    {
+      "manifest": {
+        "id": "all_supjav",
+        "name": "SupJav",
+        "version": 36,
+        "apiVersion": 1,
+        "language": "all",
+        "languages": [
+          "en",
+          "ja",
+          "zh"
+        ],
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.supjav v16.36 (https://supjav.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "supjav.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_supjav.js",
+      "sha256": "edb3f07d0f1ccfa491a4e668cd58662b20db1c0fd0f905573feeb5a9e0bed255"
+    },
+    {
+      "manifest": {
+        "id": "all_torbox",
+        "name": "Torbox",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.torbox v16.3 (https://api.torbox.app). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "T",
+        "hosts": [
+          "api.torbox.app"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_torbox.js",
+      "sha256": "006029787645f59135f935f70e181950f9319b36c79a620ff4294862998d32d4"
+    },
+    {
+      "manifest": {
+        "id": "all_torrentio",
+        "name": "Torrentio (Torrent / Debrid)",
+        "version": 14,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.torrentio v16.14 (https://torrentio.strem.fun) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "T",
+        "hosts": [
+          "torrentio.strem.fun"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_torrentio.js",
+      "sha256": "d751f36ea0141e4bf42f37f41545206d54cdc8df70d249a58353d1f6c3ba81e5"
+    },
+    {
+      "manifest": {
+        "id": "all_torrentioanime",
+        "name": "Torrentio Anime (Torrent / Debrid)",
+        "version": 26,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.torrentioanime v16.26 (https://torrentio.strem.fun) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "T",
+        "hosts": [
+          "torrentio.strem.fun"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/all_torrentioanime.js",
+      "sha256": "75f9472279862d40d8fcfc8714433b63f66f1e230f7aa33fd9abf3f14714e8af"
+    },
+    {
+      "manifest": {
+        "id": "all_xnxx",
+        "name": "Xnxx",
+        "version": 6,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.xnxx v16.6 (https://www.xnxx.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "X",
+        "hosts": [
+          "www.xnxx.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_xnxx.js",
+      "sha256": "c538a743ee46d50fa04aa8e36a5af502e17757e828b1b33a0f76f8502aff961b"
+    },
+    {
+      "manifest": {
+        "id": "all_xvideos",
+        "name": "Xvideos",
+        "version": 6,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.xvideos v16.6 (https://www.xvideos.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "X",
+        "hosts": [
+          "www.xvideos.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_xvideos.js",
+      "sha256": "254fc6cefb1a97017f9837be89a4fe1633c2e1a5aa923804d89de60d8ed33420"
+    },
+    {
+      "manifest": {
+        "id": "all_yfantasy",
+        "name": "YFantasy",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "all",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.yfantasy v16.5 (https://yfantasy.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "Y",
+        "hosts": [
+          "yfantasy.me"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/all_yfantasy.js",
+      "sha256": "ee64d01b2924ab4a412b3d8a5aef126f6a30f8b3aa32d632b2533e4fad145b8d"
+    },
+    {
+      "manifest": {
+        "id": "ar_anime4up",
+        "name": "Anime4up",
+        "version": 88,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.anime4up v16.88 (https://animee4up.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animee4up.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_anime4up.js",
+      "sha256": "84ed16f58de17c75de6e9a2195b0c17badf281f096616e2fd0cf8a9ca41b905d"
+    },
+    {
+      "manifest": {
+        "id": "ar_animeblkom",
+        "name": "Anime Blkom",
+        "version": 34,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.animeblkom v16.34 (https://animeblkom.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animeblkom.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_animeblkom.js",
+      "sha256": "40a2b1e081b269d6fa15fc76fc900ff80cae524e1a6d63d2d4429242083e12f2"
+    },
+    {
+      "manifest": {
+        "id": "ar_animelek",
+        "name": "AnimeLek",
+        "version": 45,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.animelek v16.45 (https://animelek.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animelek.me"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_animelek.js",
+      "sha256": "34619f87db93dd57769e97a6c7d3b560c3febbcac738fe10c9af404e9507d5a4"
+    },
+    {
+      "manifest": {
+        "id": "ar_animerco",
+        "name": "Animerco",
+        "version": 69,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.animerco v16.69 (https://jet.animerco.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "jet.animerco.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_animerco.js",
+      "sha256": "a0db011b1d1a83165ae19ac3090a32807eca4fc3768e6b22166ba9a5abd84659"
+    },
+    {
+      "manifest": {
+        "id": "ar_arabanime",
+        "name": "ArabAnime",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.arabanime v16.4 (https://www.arabanime.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.arabanime.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_arabanime.js",
+      "sha256": "ca7b2f0f44a7b1ec4c49ee218550e760b9666940e22a8935ceebc63bd3780184"
+    },
+    {
+      "manifest": {
+        "id": "ar_arabseed",
+        "name": "Arab Seed",
+        "version": 37,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.arabseed v16.37 (https://m.myseed.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "m.myseed.tv"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_arabseed.js",
+      "sha256": "fddbdd4781576f482130d8e3502f3570797cd8d83db2a27acf6fc12581654f86"
+    },
+    {
+      "manifest": {
+        "id": "ar_asia2tv",
+        "name": "asia2tv",
+        "version": 42,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.asia2tv v16.42 (https://ww1.asia2tv.pw). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "ww1.asia2tv.pw"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_asia2tv.js",
+      "sha256": "7ec2a1d0366732977a327482542d348bc597857bf6047df8e21728777d42edda"
+    },
+    {
+      "manifest": {
+        "id": "ar_cimaleek",
+        "name": "Cimaleek",
+        "version": 15,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.cimaleek v16.15 (https://m.cimaleek.pw). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "m.cimaleek.pw"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_cimaleek.js",
+      "sha256": "d98a9fa647d10aac33cdfdd02772a36d3301b4fc24894dec466afb593374b9d5"
+    },
+    {
+      "manifest": {
+        "id": "ar_egydead",
+        "name": "Egy Dead",
+        "version": 39,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.egydead v16.39 (https://tv10.egydead.live). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "E",
+        "hosts": [
+          "tv10.egydead.live"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_egydead.js",
+      "sha256": "05690fac1510f11cdb968373c87520be00520521816ce84d89d8c25c19781359"
+    },
+    {
+      "manifest": {
+        "id": "ar_faselhd",
+        "name": "FASELHD",
+        "version": 32,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.faselhd v16.32 (https://www.faselhd.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "www.faselhd.cc"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_faselhd.js",
+      "sha256": "e2b6dfc2a736e20cf74191d79f57c3804f946f34da9e06ad0d31c393706682bf"
+    },
+    {
+      "manifest": {
+        "id": "ar_okanime",
+        "name": "Okanime",
+        "version": 32,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.okanime v16.32 (https://www.okanime.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "O",
+        "hosts": [
+          "www.okanime.xyz"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_okanime.js",
+      "sha256": "485a292811833ec93ce102dc1521e2b8164517e70475b2bb83fad4cf5edeec95"
+    },
+    {
+      "manifest": {
+        "id": "ar_tuktukcinema",
+        "name": "Tuktuk Cinema",
+        "version": 18,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.tuktukcinema v16.18 (https://tuktukcinema.top). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "T",
+        "hosts": [
+          "tuktukcinema.top"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_tuktukcinema.js",
+      "sha256": "dc178302b7687f18f79f68a36c9f5e9993f0515ff779f272c4515f0b989e9a42"
+    },
+    {
+      "manifest": {
+        "id": "ar_witanime",
+        "name": "WIT ANIME",
+        "version": 72,
+        "apiVersion": 1,
+        "language": "ar",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.witanime v16.72 (https://witanime.site). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "witanime.site"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ar_witanime.js",
+      "sha256": "d72b7118e08cd41edebc6fe403c028793afa04ba4df7ddfde456b779f09febf2"
+    },
+    {
+      "manifest": {
+        "id": "bg_filmifen",
+        "name": "FilmiFen",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "bg",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bg.filmifen v16.7 (https://filmifen.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "filmifen.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/bg_filmifen.js",
+      "sha256": "6978ddb795de45bfb3f71dce7dbace60404acd93f9fb4079fb86c72f885f0b54"
+    },
+    {
+      "manifest": {
+        "id": "bn_agnisys",
+        "name": "AgniSYS",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "bn",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.agnisys v16.2 (http://182.252.81.180:8096). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "182.252.81.180"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/bn_agnisys.js",
+      "sha256": "97f6d8ce9ddf4dfd268bd6b1130b72471c2552cb11524b6ea0427c0ac599dc5a"
+    },
+    {
+      "manifest": {
+        "id": "bn_amaderftp",
+        "name": "Amader FTP",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "bn",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.amaderftp v16.2 (http://amaderftp.net:8096). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "amaderftp.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/bn_amaderftp.js",
+      "sha256": "09fa7646826571d8c366fe07ef81259567a1a768f476091a46651b227d61d6a3"
+    },
+    {
+      "manifest": {
+        "id": "bn_fanush",
+        "name": "Fanush",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "bn",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.fanush v16.2 (http://103.132.95.221:8096). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "103.132.95.221"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/bn_fanush.js",
+      "sha256": "51dc0372b0a7cb10301a94009e18b26464b28b0d5344cf382681800394b0611c"
+    },
+    {
+      "manifest": {
+        "id": "bn_fmftp",
+        "name": "FM FTP",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "bn",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.fmftp v16.1 (https://fmftp.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "fmftp.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/bn_fmftp.js",
+      "sha256": "22c964e33f2665131441c8165296df45fc5c02dd8fb3a87846498844652d3b29"
+    },
+    {
+      "manifest": {
+        "id": "bn_fojik",
+        "name": "Fojik",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "bn",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.fojik v16.2 (https://fojik.site). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "fojik.site"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/bn_fojik.js",
+      "sha256": "68bb5446d237f64516cd27772f41c3bfb02221f5f7e51a5d4d5a802f023858cb"
+    },
+    {
+      "manifest": {
+        "id": "bn_jellyfinbijoy",
+        "name": "Bijoy",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "bn",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.jellyfinbijoy v16.2 (http://10.20.30.50). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "B",
+        "hosts": [
+          "10.20.30.50"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/bn_jellyfinbijoy.js",
+      "sha256": "b7e1e652f75665b0f387e95c59b1210b956c6445875787565954daad930dc36f"
+    },
+    {
+      "manifest": {
+        "id": "bn_roarzone",
+        "name": "RoarZone",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "bn",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.roarzone v16.2 (https://play.roarzone.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "R",
+        "hosts": [
+          "play.roarzone.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/bn_roarzone.js",
+      "sha256": "8cee68e9118d344078b14a04baebeca471bb5d617b571c0344f0806b16ba5030"
+    },
+    {
+      "manifest": {
+        "id": "de_animebase",
+        "name": "Anime-Base",
+        "version": 52,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.animebase v16.52 (https://anime-base.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anime-base.net"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/de_animebase.js",
+      "sha256": "5ece35e6fbc83bbb30c868c076a4174f45c87aa610fac4490a6924793cb29069"
+    },
+    {
+      "manifest": {
+        "id": "de_animeloads",
+        "name": "Anime-Loads",
+        "version": 31,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.animeloads v16.31 (https://www.anime-loads.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.anime-loads.org"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/de_animeloads.js",
+      "sha256": "dc14c8478e8763d96a1846b4ed7ede8ff8449fe323e24b66c290c2d88736f136"
+    },
+    {
+      "manifest": {
+        "id": "de_animestream",
+        "name": "Anime-Stream",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.animestream v16.4 (https://anime-stream.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anime-stream.to"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/de_animestream.js",
+      "sha256": "5928daa5e2bf100925e24c32908c2314046079aca126f7818e342c7fb653bb63"
+    },
+    {
+      "manifest": {
+        "id": "de_animetoast",
+        "name": "AnimeToast",
+        "version": 42,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.animetoast v16.42 (https://www.animetoast.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.animetoast.cc"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/de_animetoast.js",
+      "sha256": "af26c048eb3355517052452c45da4f3892f3d872d523e845ad8bbaa667d67b6d"
+    },
+    {
+      "manifest": {
+        "id": "de_aniworld",
+        "name": "AniWorld",
+        "version": 44,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.aniworld v16.44 (https://aniworld.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "aniworld.to"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/de_aniworld.js",
+      "sha256": "211da840c73a9a8e99fd9fbc591b9f2578034e3a12b96dcf8f9c01dd876bf3a4"
+    },
+    {
+      "manifest": {
+        "id": "de_filmpalast",
+        "name": "FilmPalast",
+        "version": 32,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.filmpalast v16.32 (https://filmpalast.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "filmpalast.to"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/de_filmpalast.js",
+      "sha256": "7be16875e140581a9b8ca6e25a818ac8a15a35623e40cb97e02db27d3e956103"
+    },
+    {
+      "manifest": {
+        "id": "de_kinoking",
+        "name": "Kinoking",
+        "version": 41,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.kinoking v16.41 (https://kinoking.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "K",
+        "hosts": [
+          "kinoking.cc"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/de_kinoking.js",
+      "sha256": "b573e97621d2d7f648d51c92548c1e93e80964c14db4a32322157205806ce74c"
+    },
+    {
+      "manifest": {
+        "id": "de_kool",
+        "name": "Kool",
+        "version": 32,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.kool v16.32 (https://www.kool.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "K",
+        "hosts": [
+          "www.kool.to"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/de_kool.js",
+      "sha256": "9939166c0e793c744c4102ab8cb58c7ca6d90a5a25b3843500f1c37c247521b4"
+    },
+    {
+      "manifest": {
+        "id": "de_moflixstream",
+        "name": "Moflix-Stream",
+        "version": 36,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.moflixstream v16.36 (https://moflix-stream.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "moflix-stream.xyz"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/de_moflixstream.js",
+      "sha256": "2e0d4a50370141ccdcd4a48d46a065a15f5fa7175d0d76f3f0d26e424ed011ba"
+    },
+    {
+      "manifest": {
+        "id": "de_movie4k",
+        "name": "Movie4k",
+        "version": 23,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.movie4k v16.23 (https://movie4k.stream). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "movie4k.stream"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/de_movie4k.js",
+      "sha256": "413a983302e203828d626e0c3f3b616d86902f9f9281f39abbdebac4c0051cbc"
+    },
+    {
+      "manifest": {
+        "id": "de_serienstream",
+        "name": "Serienstream",
+        "version": 39,
+        "apiVersion": 1,
+        "language": "de",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.serienstream v16.39 (https://serienstream.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "serienstream.to"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/de_serienstream.js",
+      "sha256": "823c6beeeb9751a7f960bab04257bdb08343cb424e06ab4c90b009db2111e1d5"
+    },
+    {
+      "manifest": {
+        "id": "en_anichan",
+        "name": "AniChan",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anichan v16.1 (https://anichan.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anichan.to"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_anichan.js",
+      "sha256": "d7111fb81b7e33bc85ed91565b315cb849fe310d1f0ce460c95c58e81a5487b9"
+    },
+    {
+      "manifest": {
+        "id": "en_anichi",
+        "name": "Anichi",
+        "version": 16,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anichi v16.16 (https://anichi.cz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anichi.cz"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_anichi.js",
+      "sha256": "ddd3647f52fcacb61c828f45ae5e6d9a91ca40227809ba9b5efaa647cadcce76"
+    },
+    {
+      "manifest": {
+        "id": "en_anidb",
+        "name": "AniDB",
+        "version": 15,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anidb v16.15 (https://anilab2.amdapi.click). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anilab2.amdapi.click"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_anidb.js",
+      "sha256": "8c8d013c802662e5a969102d2df31f5a43b5fafcd3443df90daa363ccc04ff5b"
+    },
+    {
+      "manifest": {
+        "id": "en_anigato",
+        "name": "Anigato",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anigato v16.3 (https://anigato.lol). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anigato.lol"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_anigato.js",
+      "sha256": "5b6e8f5c77e59c83355e1676c786020dddbfbcef91cb600c9af521e0f06a6e74"
+    },
+    {
+      "manifest": {
+        "id": "en_anihq",
+        "name": "AniHQ",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anihq v16.7 (https://anihq.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anihq.cc"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_anihq.js",
+      "sha256": "11da6b1a5330133119745ba02224e4e6a2c9e11eda67b5ac204d69ba08c8d84e"
+    },
+    {
+      "manifest": {
+        "id": "en_anikage",
+        "name": "Anikage",
+        "version": 11,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anikage v16.11 (https://anikage.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anikage.cc"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_anikage.js",
+      "sha256": "dc21fc4c64b0ce3ff0136f550bfbc23cd5f26db085bb4381f9a49ac915425005"
+    },
+    {
+      "manifest": {
+        "id": "en_anikoto",
+        "name": "Anikoto",
+        "version": 16,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anikoto v16.16 (https://anikototv.bz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anikototv.bz"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_anikoto.js",
+      "sha256": "ea5cf1ba4c5e9897e2608db7652141ad9cfadaaefc5fa811320b834a9007f5ce"
+    },
+    {
+      "manifest": {
+        "id": "en_anilist",
+        "name": "AniList",
+        "version": 17,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anilist v16.17 (https://anilist.co). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anilist.co"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_anilist.js",
+      "sha256": "b014186d4ebff69d02a83fef3b6cfc82ca309271b16d683cba5c67e4d8b07ed5"
+    },
+    {
+      "manifest": {
+        "id": "en_animegg",
+        "name": "AnimeGG",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animegg v16.3 (https://www.animegg.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.animegg.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_animegg.js",
+      "sha256": "db00923fd3a88f37c3f83eaa75784af31984f62e8642ec4b4474117c8a2edeed"
+    },
+    {
+      "manifest": {
+        "id": "en_animeheaven",
+        "name": "AnimeHeaven",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animeheaven v16.2 (https://animeheaven.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animeheaven.me"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_animeheaven.js",
+      "sha256": "9f279a23f5f39bafac7f1952bf5485e2c53e667a554f30621d659136c02a0151"
+    },
+    {
+      "manifest": {
+        "id": "en_animekhor",
+        "name": "AnimeKhor",
+        "version": 39,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animekhor v16.39 (https://animekhor.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animekhor.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_animekhor.js",
+      "sha256": "1b5c735bf4237a8b72f14634b210fd32da4995e10f14623f469163c7fe945e7e"
+    },
+    {
+      "manifest": {
+        "id": "en_animenosub",
+        "name": "Animenosub",
+        "version": 37,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animenosub v16.37 (https://animenosub.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animenosub.to"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_animenosub.js",
+      "sha256": "a02c5fe7d6a9390c5b7e4beffbc185bbce43f6ff28b065cb66b444a9e4ca5444"
+    },
+    {
+      "manifest": {
+        "id": "en_animepahe",
+        "name": "AnimePahe",
+        "version": 61,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animepahe v16.61 (https://animepahe.pw). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animepahe.pw"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_animepahe.js",
+      "sha256": "a7b9e892cb009bf0eeb344cc791dc3a07968d4cfa8f921c72beaf2839a233796"
+    },
+    {
+      "manifest": {
+        "id": "en_animeparadise",
+        "name": "AnimeParadise",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animeparadise v16.5 (https://www.animeparadise.moe). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.animeparadise.moe"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_animeparadise.js",
+      "sha256": "6a5e5450774274ebd9b67d7d7afeebe598bdd271aff1c3864251f806bbc09ffb"
+    },
+    {
+      "manifest": {
+        "id": "en_animesalt",
+        "name": "Animesalt (Unoriginal)",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animesalt v16.3 (https://animesalt.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animesalt.me"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_animesalt.js",
+      "sha256": "074bfe8940f3b404a0e755e642a89f30faa01acb64950b30608b83d7b992f213"
+    },
+    {
+      "manifest": {
+        "id": "en_animesogo",
+        "name": "AnimeSogo",
+        "version": 15,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animesogo v16.15 (https://animesogo.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animesogo.to"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_animesogo.js",
+      "sha256": "9f9ad51066becd10fbd7e0dae452fe777bc862089949798fc2ef02bb80d009d7"
+    },
+    {
+      "manifest": {
+        "id": "en_animesuge",
+        "name": "AnimeSuge",
+        "version": 15,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animesuge v16.15 (https://animesuge.cz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animesuge.cz"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_animesuge.js",
+      "sha256": "429f6d5161a0fc5a8ba7839192c486f4ba00dada6cdfed1e98ac4da8f41bbb91"
+    },
+    {
+      "manifest": {
+        "id": "en_animetake",
+        "name": "AnimeTake",
+        "version": 25,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animetake v16.25 (https://animetake.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animetake.tv"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_animetake.js",
+      "sha256": "209636cc75e9c26949bd98e55ba7c58620a5f63b8395757e91513afd9af70bf5"
+    },
+    {
+      "manifest": {
+        "id": "en_animetoki",
+        "name": "AnimeToki",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animetoki v16.4 (https://animetoki.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animetoki.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_animetoki.js",
+      "sha256": "6eff9e71774c89b0977890fba35c5d5ec03c08ed60291bf4c7e1ed7c80c5fd4c"
+    },
+    {
+      "manifest": {
+        "id": "en_animex",
+        "name": "Animex",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animex v16.2 (https://animex.one). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animex.one"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_animex.js",
+      "sha256": "be4de6b1ec5fcecbeb461b2cec24a70a0b4cf308b685ff0155a97f8d1edff716"
+    },
+    {
+      "manifest": {
+        "id": "en_animostream",
+        "name": "Animostream",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animostream v16.3 (https://www.animostream.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.animostream.xyz"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_animostream.js",
+      "sha256": "e0f6d333602ea8aa8ed31f659b1578c41fd49bb9dc3f3c7a5dad8ed3e302fa82"
+    },
+    {
+      "manifest": {
+        "id": "en_animotvslash",
+        "name": "ANIMOTVSLASH",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animotvslash v16.12 (https://animotvslash.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animotvslash.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_animotvslash.js",
+      "sha256": "b95cbca12afb7e25bab5e56ec915a9308dc1433c7f6a88c5ea9b0ebb0f9e0c63"
+    },
+    {
+      "manifest": {
+        "id": "en_anisnatch",
+        "name": "AniSnatch",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anisnatch v16.1 (https://anisnatch.cz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anisnatch.cz"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_anisnatch.js",
+      "sha256": "b859f69d118b0df0e848d141c0da0e2855cd83b2b2675f0d687a026f09ec5bd9"
+    },
+    {
+      "manifest": {
+        "id": "en_aniwave",
+        "name": "AniWave (Unoriginal)",
+        "version": 18,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.aniwave v16.18 (https://animewave.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animewave.to"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_aniwave.js",
+      "sha256": "a5c3280f20c366c0986b47f325fb4f04aa34188dca099bbc3e67168bcd26d953"
+    },
+    {
+      "manifest": {
+        "id": "en_asiaflix",
+        "name": "AsiaFlix",
+        "version": 40,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.asiaflix v16.40 (https://asiaflix.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "asiaflix.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_asiaflix.js",
+      "sha256": "a0fcd148085b298a6c6e18e43bda65f61711f08afa46f5a839c5f408c701cec8"
+    },
+    {
+      "manifest": {
+        "id": "en_av1encodes",
+        "name": "AV1Encodes",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.av1encodes v16.7 (https://animealpha.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animealpha.cc"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_av1encodes.js",
+      "sha256": "19487983f164fe8babf8c7e1b1e1a0370ba9564313e598360748f56adcd9a436"
+    },
+    {
+      "manifest": {
+        "id": "en_bingr",
+        "name": "Bingr",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.bingr v16.1 (https://bingr.ac). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "B",
+        "hosts": [
+          "bingr.ac"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_bingr.js",
+      "sha256": "b02281b5179c2cfa95c7ce9c84968e121f9a94a1ac21d939ef86cdbb303cf114"
+    },
+    {
+      "manifest": {
+        "id": "en_blzone",
+        "name": "BLZone",
+        "version": 17,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.blzone v16.17 (https://blzone.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "B",
+        "hosts": [
+          "blzone.net"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_blzone.js",
+      "sha256": "71428c50543de36f1cd3516e7c14a0de2c8c2918d6803635e91bb479eedcf011"
+    },
+    {
+      "manifest": {
+        "id": "en_chikianimation",
+        "name": "Chikianimation",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.chikianimation v16.3 (https://chikianimation.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "chikianimation.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_chikianimation.js",
+      "sha256": "9bf518663fba5a19808c434a7fb928769eb4e7d3e3c9fa93939912bbc6a9e0f0"
+    },
+    {
+      "manifest": {
+        "id": "en_cinejoy",
+        "name": "Cinejoy",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.cinejoy v16.5 (https://cinejoy.pk). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "cinejoy.pk"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_cinejoy.js",
+      "sha256": "ff5e759bcd4c93c30f2b046ad840cb49db8c3d3a053c839c26281b3f57b08fe1"
+    },
+    {
+      "manifest": {
+        "id": "en_cinemacity",
+        "name": "CinemaCity",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.cinemacity v16.1 (https://cinemacity.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "cinemacity.cc"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_cinemacity.js",
+      "sha256": "532ddff8347ea2c5d196fbee81615586ef8586352b21a34931e004c40be950da"
+    },
+    {
+      "manifest": {
+        "id": "en_donghuastream",
+        "name": "DonghuaStream",
+        "version": 36,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.donghuastream v16.36 (https://donghuastream.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "D",
+        "hosts": [
+          "donghuastream.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_donghuastream.js",
+      "sha256": "b346636a6fedb14858d7be67f427f7259977a96f5a39b6070dbcc80d8fdb7cfa"
+    },
+    {
+      "manifest": {
+        "id": "en_dramanice",
+        "name": "Dramanice",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.dramanice v16.3 (https://dramanice.cl). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "D",
+        "hosts": [
+          "dramanice.cl"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_dramanice.js",
+      "sha256": "6e9ad7ed1b3b86c99e9191cb9c2a8e331cdd8f633922674e31c4bd843b37b014"
+    },
+    {
+      "manifest": {
+        "id": "en_ext1mindrama",
+        "name": "1MinDrama",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.ext1mindrama v16.2 (https://1mindrama.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "1",
+        "hosts": [
+          "1mindrama.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_ext1mindrama.js",
+      "sha256": "389c1608b229c28b087bd8a078f4aeac12d8f466713325a187b05c694b2f3fb9"
+    },
+    {
+      "manifest": {
+        "id": "en_fboxtv",
+        "name": "FboxTV",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.fboxtv v16.2 (https://fboxtv.bz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "fboxtv.bz"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_fboxtv.js",
+      "sha256": "5f99e66848bc4598ff3fb90594988f8cea643063084d2716fd6cb22eedf86ee4"
+    },
+    {
+      "manifest": {
+        "id": "en_flixhub",
+        "name": "FlixHub",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.flixhub v16.1 (https://flixhub.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "flixhub.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_flixhub.js",
+      "sha256": "614be24c51fdc543c85052934e97c1879c8b5441bea6cb94dcb997a3a0e72817"
+    },
+    {
+      "manifest": {
+        "id": "en_fullraces",
+        "name": "Fullraces",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.fullraces v16.2 (https://fullraces.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "fullraces.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_fullraces.js",
+      "sha256": "3141aca710c573ee2ec099abc86c7f5597119b72a9e6c1fbf8779efad079f110"
+    },
+    {
+      "manifest": {
+        "id": "en_gotaku",
+        "name": "Gotaku",
+        "version": 14,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.gotaku v16.14 (https://gotaku.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "G",
+        "hosts": [
+          "gotaku.to"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_gotaku.js",
+      "sha256": "2d7e80567ed495d623ba83ca9eb4fb55115a3a1e30df975a4b2af6d5d5208434"
+    },
+    {
+      "manifest": {
+        "id": "en_hahomoe",
+        "name": "haho.moe",
+        "version": 13,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hahomoe v16.13 (https://haho.moe). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "haho.moe"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_hahomoe.js",
+      "sha256": "8234cca47e5a5d595be8a5d0f308340060d2068def5bfcbb34803cd2e74a5a52"
+    },
+    {
+      "manifest": {
+        "id": "en_hanime",
+        "name": "hanime.tv",
+        "version": 28,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hanime v16.28 (https://hanime.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hanime.tv"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_hanime.js",
+      "sha256": "d2c8c337f880df80237da5abbe1eff9bb48fa9901a9bcfa9760334f4fd70df7f"
+    },
+    {
+      "manifest": {
+        "id": "en_hentaihaven",
+        "name": "HentaiHaven",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hentaihaven v16.12 (https://hentaihaven.xxx). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hentaihaven.xxx"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_hentaihaven.js",
+      "sha256": "489a382556b22045f112071299b27de24de09f4a85c911c24f76821a589ab149"
+    },
+    {
+      "manifest": {
+        "id": "en_hentaimama",
+        "name": "HentaiMama",
+        "version": 11,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hentaimama v16.11 (https://hentaimama.io). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hentaimama.io"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_hentaimama.js",
+      "sha256": "cdad81a307b25ea017eb0add87421aacbd1c0b5073a2c80e9a84cb9200eac6d8"
+    },
+    {
+      "manifest": {
+        "id": "en_hexawatch",
+        "name": "HexaWatch",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hexawatch v16.12 (https://hexa.su). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hexa.su"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_hexawatch.js",
+      "sha256": "540c604af316f11a2c8d40b7c97b5faa0d3c56d95be509711c7fc067e89e715d"
+    },
+    {
+      "manifest": {
+        "id": "en_hstream",
+        "name": "Hstream",
+        "version": 15,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hstream v16.15 (https://hstream.moe). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hstream.moe"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_hstream.js",
+      "sha256": "fdd098b4d8f355fdd44c00371856333cbcd6097e22d061d1856742efc1bd4838"
+    },
+    {
+      "manifest": {
+        "id": "en_jpfilms",
+        "name": "JPFilms",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.jpfilms v16.7 (https://kodasusaka.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "J",
+        "hosts": [
+          "kodasusaka.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_jpfilms.js",
+      "sha256": "6f6199aaf72245eed2b5d2a54b1b82c7c6c1bd87f9cf87eec7eeeedfb5eacc8b"
+    },
+    {
+      "manifest": {
+        "id": "en_kayoanime",
+        "name": "Kayoanime",
+        "version": 17,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kayoanime v16.17 (https://kayoanime.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "K",
+        "hosts": [
+          "kayoanime.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_kayoanime.js",
+      "sha256": "92f76584516d121dc91732db0a79ead9ff027ac76b6a6e092cdfa99cdfc78cd8"
+    },
+    {
+      "manifest": {
+        "id": "en_kickassanime",
+        "name": "KickAssAnime",
+        "version": 67,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kickassanime v16.67 (https://kaa.al). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "K",
+        "hosts": [
+          "kaa.al"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_kickassanime.js",
+      "sha256": "dd177f66c66bbcc95c4d74598222ba530183872a2edee880c856d04241ff295e"
+    },
+    {
+      "manifest": {
+        "id": "en_kimoitv",
+        "name": "KimoiTV",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kimoitv v16.3 (https://kimoitv.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "K",
+        "hosts": [
+          "kimoitv.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_kimoitv.js",
+      "sha256": "9a809932c302a7d6e3ff54a640f6f95dee174624c0e2c5d5dd118719bdcac215"
+    },
+    {
+      "manifest": {
+        "id": "en_kisskh",
+        "name": "KissKH",
+        "version": 14,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kisskh v16.14 (https://kisskh.ovh). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "K",
+        "hosts": [
+          "kisskh.ovh"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_kisskh.js",
+      "sha256": "d691593a60bfaf272e7f11bc6d5b6b331a7056397f079991b3fcc50849e8aed2"
+    },
+    {
+      "manifest": {
+        "id": "en_kotokai",
+        "name": "AnimeKai (Unoriginal)",
+        "version": 16,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kotokai v16.16 (https://animekaitv.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animekaitv.to"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_kotokai.js",
+      "sha256": "4d834f82e9e064f84917c44115ce04fe28c0cc8e71054aeb29e0efe90437faac"
+    },
+    {
+      "manifest": {
+        "id": "en_luciferdonghua",
+        "name": "LuciferDonghua",
+        "version": 32,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.luciferdonghua v16.32 (https://luciferdonghua.in). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "L",
+        "hosts": [
+          "luciferdonghua.in"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_luciferdonghua.js",
+      "sha256": "03c7ac36ff797f67f5fefc5b9bc3ebc441d1ae5ee585c24077b28c15031930ab"
+    },
+    {
+      "manifest": {
+        "id": "en_lunar",
+        "name": "Lunar",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.lunar v16.2 (https://lunarx.cz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "L",
+        "hosts": [
+          "lunarx.cz"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_lunar.js",
+      "sha256": "15682b2540a853303ca6c6550b5085f06a7f2698cbfbddfad1cbc3e9f2a954c5"
+    },
+    {
+      "manifest": {
+        "id": "en_mapple",
+        "name": "Mapple",
+        "version": 10,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.mapple v16.10 (https://mapple.fun). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "mapple.fun"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_mapple.js",
+      "sha256": "5ecdb7a69dcfe586ac8ae924214a685de85981e1f97f752b3122cb866701f836"
+    },
+    {
+      "manifest": {
+        "id": "en_mkissa",
+        "name": "MKissa",
+        "version": 81,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.mkissa v16.81 (https://mkissa.to/anime). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "mkissa.to"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_mkissa.js",
+      "sha256": "d7038d802e94988eff784666d835ae639c8521aff01d586d9d63067113b9d51e"
+    },
+    {
+      "manifest": {
+        "id": "en_moviesmod",
+        "name": "MoviesMod",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.moviesmod v16.7 (https://moviesmod.free). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "moviesmod.free"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_moviesmod.js",
+      "sha256": "aeffbbbedb51ba7142b634cd0bd3e4b574cf843ec356c14753c5fc34a4ef78c7"
+    },
+    {
+      "manifest": {
+        "id": "en_moviewala",
+        "name": "Moviewala",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.moviewala v16.1 (https://moviewala.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "moviewala.tv"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_moviewala.js",
+      "sha256": "bdd0cb2372bc308b62ef75be872512bfc577c009255d7803b347a33dfc505941"
+    },
+    {
+      "manifest": {
+        "id": "en_myasiantv",
+        "name": "Myasiantv",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.myasiantv v16.4 (https://myasiantv.com.lv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "myasiantv.com.lv"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_myasiantv.js",
+      "sha256": "43725c20c99db6141ff51ba8acdb33531a60c1655c445eeea87650cb178905ed"
+    },
+    {
+      "manifest": {
+        "id": "en_myrunningman",
+        "name": "My Running Man",
+        "version": 17,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.myrunningman v16.17 (https://www.myrunningman.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "www.myrunningman.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_myrunningman.js",
+      "sha256": "ff5f794bd426d4140abebd6ae071855f56642883035934421b11ddba313b5268"
+    },
+    {
+      "manifest": {
+        "id": "en_nepu",
+        "name": "Nepu",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.nepu v16.2 (https://nepu.io). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "N",
+        "hosts": [
+          "nepu.io"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_nepu.js",
+      "sha256": "b5f45eb726dd35187d794ac554e0c6d643785d4f9145294fc27bfbc152290e85"
+    },
+    {
+      "manifest": {
+        "id": "en_onetouchtv",
+        "name": "OneTouch TV",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.onetouchtv v16.1 (https://onetouchtv.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "O",
+        "hosts": [
+          "onetouchtv.xyz"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_onetouchtv.js",
+      "sha256": "5e44389fc77c7a0b4f7269a6f5525058629e4a8dea940b19577f891fb8f4cd94"
+    },
+    {
+      "manifest": {
+        "id": "en_oppaistream",
+        "name": "Oppai Stream",
+        "version": 8,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.oppaistream v16.8 (https://oppai.stream). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "O",
+        "hosts": [
+          "oppai.stream"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_oppaistream.js",
+      "sha256": "9ca7355e710aac46280d262ca843e76847907047cd19ab40ad899a4f0dcd0069"
+    },
+    {
+      "manifest": {
+        "id": "en_pinoymoviepedia",
+        "name": "PinoyMoviePedia",
+        "version": 15,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.pinoymoviepedia v16.15 (https://pinoymoviepedia.ru). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "P",
+        "hosts": [
+          "pinoymoviepedia.ru"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_pinoymoviepedia.js",
+      "sha256": "fa0e2940f8acf7608350eab0e0ed2641f098bcf1858633b1f8d1776bcc2d34fc"
+    },
+    {
+      "manifest": {
+        "id": "en_pornhub",
+        "name": "Pornhub",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.pornhub v16.1 (https://www.pornhub.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "P",
+        "hosts": [
+          "www.pornhub.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_pornhub.js",
+      "sha256": "04f9f426916c761fa4892649448d7a7802da47893f0a7f6b862c2a7beb837035"
+    },
+    {
+      "manifest": {
+        "id": "en_reanime",
+        "name": "Re:ANIME",
+        "version": 24,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Anime catalogue from Re:ANIME (https://reanime.cz). Converted from Yuzono eu.kanade.tachiyomi.animeextension.en.reanime v16.24 with the Hoshi JS implementation from hoshi-extensions. Browse, search and find episodes; streaming is blocked by the site's encryption.",
+        "author": "Abenezer Fekadu / Yuzono metadata",
+        "icon": "R",
+        "hosts": [
+          "reanime.cz",
+          "*.reanime.cz",
+          "s4.anilist.co",
+          "image.tmdb.org"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_reanime.js",
+      "sha256": "a6601e07ade37f5e3135391b6ead0ee2bed4ed5fb71af13f723671a39f75dbc1"
+    },
+    {
+      "manifest": {
+        "id": "en_rule34video",
+        "name": "Rule34Video",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.rule34video v16.12 (https://rule34video.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "R",
+        "hosts": [
+          "rule34video.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_rule34video.js",
+      "sha256": "609f49c6a73e40efbf07d6dc99bd7f280a511ab7125aec5a69f5e68c5f26081a"
+    },
+    {
+      "manifest": {
+        "id": "en_senshi",
+        "name": "Senshi",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.senshi v16.7 (https://senshi.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "senshi.to"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_senshi.js",
+      "sha256": "4026ac5b6c7c0a55717eb408e5730b8086d29fff74bc57c7076caea38e452b0b"
+    },
+    {
+      "manifest": {
+        "id": "en_shuttletv",
+        "name": "ShuttleTV",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.shuttletv v16.3 (https://shuttletv.pk). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "shuttletv.pk"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_shuttletv.js",
+      "sha256": "5a59b48f3d288ca20f64a663248f49790737b91aac1df96a428b4e805f0512e4"
+    },
+    {
+      "manifest": {
+        "id": "en_uhdmovies",
+        "name": "UHD Movies",
+        "version": 22,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.uhdmovies v16.22 (https://uhdmovies.ceo). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "U",
+        "hosts": [
+          "uhdmovies.ceo"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_uhdmovies.js",
+      "sha256": "b64e69e6336d6340b6f5bd81148d392eadde0c5f51e7eb72bc3460a8efae4b00"
+    },
+    {
+      "manifest": {
+        "id": "en_uniquestream",
+        "name": "UniqueStream",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.uniquestream v16.12 (https://anime.uniquestream.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "U",
+        "hosts": [
+          "anime.uniquestream.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_uniquestream.js",
+      "sha256": "a5f1df3c03de8897f5da1e94ff499ff0bae6a74be096e44383609ae2537ab7f6"
+    },
+    {
+      "manifest": {
+        "id": "en_vegamovies",
+        "name": "Vegamovies",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.vegamovies v16.1 (https://vegamovies31.co.in). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "V",
+        "hosts": [
+          "vegamovies31.co.in"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_vegamovies.js",
+      "sha256": "a63473c5105c745dbbb69fd52df40d7c4702833f27121919446c42bbcb50c2e5"
+    },
+    {
+      "manifest": {
+        "id": "en_vidbox",
+        "name": "Vidbox",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.vidbox v16.1 (https://vidbox.ac). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "V",
+        "hosts": [
+          "vidbox.ac"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_vidbox.js",
+      "sha256": "6f8227afc6e265aefc78ef5235bf821e3ee9519d7843def7177e754726a78fd8"
+    },
+    {
+      "manifest": {
+        "id": "en_watchanimez",
+        "name": "WatchAnimeZ",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.watchanimez v16.1 (https://watchanimez.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "watchanimez.me"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_watchanimez.js",
+      "sha256": "e5b17fcf32ea514fe31b1db25443899a384ce03181f146aff858050aadedd4d1"
+    },
+    {
+      "manifest": {
+        "id": "en_watchroo",
+        "name": "Watchroo",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.watchroo v16.2 (https://watchroo.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "watchroo.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_watchroo.js",
+      "sha256": "82018918b1eb623765f8f170a26c3f3d22ec309d008b6062e03b788bd3f2e0d3"
+    },
+    {
+      "manifest": {
+        "id": "en_wcoanimedub",
+        "name": "WcoAnimeDub",
+        "version": 13,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcoanimedub v16.13 (https://www.wcoanimedub.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "www.wcoanimedub.tv"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_wcoanimedub.js",
+      "sha256": "7b7b88a069592a45f42ee33d4d0d6d11e0f075c7291993d145ef74a11d1a57e1"
+    },
+    {
+      "manifest": {
+        "id": "en_wcoanimesub",
+        "name": "WcoAnimeSub",
+        "version": 13,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcoanimesub v16.13 (https://www.wcoanimesub.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "www.wcoanimesub.tv"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_wcoanimesub.js",
+      "sha256": "164f5745dd82463c04ccba51203312bb9cab19c10c8d326fb1aea1322f607f29"
+    },
+    {
+      "manifest": {
+        "id": "en_wcoforever",
+        "name": "WcoForever",
+        "version": 13,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcoforever v16.13 (https://www.wcoforever.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "www.wcoforever.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_wcoforever.js",
+      "sha256": "8589f468e223c5386202cbca08469be1581393e9232c48e6c1891d9a285449cc"
+    },
+    {
+      "manifest": {
+        "id": "en_wcofun",
+        "name": "Wcofun",
+        "version": 27,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcofun v16.27 (https://www.wcoflix.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "www.wcoflix.tv"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_wcofun.js",
+      "sha256": "da1729d1e9b2b8e99c5e80fd7248d948fad8c14ddc132e3f26806e820e67c5dd"
+    },
+    {
+      "manifest": {
+        "id": "en_wcostream",
+        "name": "WCOStream",
+        "version": 18,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcostream v16.18 (https://www.wcostream.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "www.wcostream.tv"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_wcostream.js",
+      "sha256": "0db614c955d1117887034a0f80711d5eaaba3e6c9fa25273822c8ee024eff286"
+    },
+    {
+      "manifest": {
+        "id": "en_wcotv",
+        "name": "WcoTv",
+        "version": 13,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcotv v16.13 (https://www.wco.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "www.wco.tv"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/en_wcotv.js",
+      "sha256": "b0262010f5610c13ad9a706820ddccfe24fbed3aecd46162a8b833b4d50f6bb0"
+    },
+    {
+      "manifest": {
+        "id": "en_xanime",
+        "name": "XAnime",
+        "version": 8,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.xanime v16.8 (https://xanime.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "X",
+        "hosts": [
+          "xanime.me"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_xanime.js",
+      "sha256": "c98d2394f7f039d18d9c6127c330e3de3e35cde4ac055ab95986a770e7bff0be"
+    },
+    {
+      "manifest": {
+        "id": "en_zinkmovies",
+        "name": "ZinkMovies",
+        "version": 1,
+        "apiVersion": 1,
+        "language": "en",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.zinkmovies v16.1 (https://new3.zinkmovies.casa). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "Z",
+        "hosts": [
+          "new3.zinkmovies.casa"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/en_zinkmovies.js",
+      "sha256": "16ab19f866e891616dda8a71175262866a58d4663526d45a86f840c28e48cddb"
+    },
+    {
+      "manifest": {
+        "id": "es_animeav1",
+        "name": "AnimeAv1",
+        "version": 14,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.animeav1 v16.14 (https://animeav1.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animeav1.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_animeav1.js",
+      "sha256": "f75970c1f41bfd020eb25ff8111ea74b614eaddfa154e96a847dd34f486a2f2f"
+    },
+    {
+      "manifest": {
+        "id": "es_animejl",
+        "name": "Animejl",
+        "version": 31,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.animejl v16.31 (https://www.anime-jl.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.anime-jl.net"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_animejl.js",
+      "sha256": "698bcd27fb5560f6222e37a7e2cba36a8b518acd206b40b4cdff00955167013f"
+    },
+    {
+      "manifest": {
+        "id": "es_animelatinohd",
+        "name": "AnimeLatinoHD",
+        "version": 61,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.animelatinohd v16.61 (https://www.animelatinohd.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.animelatinohd.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_animelatinohd.js",
+      "sha256": "b9a9c441fbb1088445f5195d30251c66f5bba61f9603d3f7eac3183b69d26fe9"
+    },
+    {
+      "manifest": {
+        "id": "es_animenix",
+        "name": "Animenix",
+        "version": 32,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.animenix v16.32 (https://animenix.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animenix.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_animenix.js",
+      "sha256": "fe9986d2fc514916bd6c82168aefec9266f0dfbbe373fe01bca917d30c8a395a"
+    },
+    {
+      "manifest": {
+        "id": "es_asialiveaction",
+        "name": "AsiaLiveAction",
+        "version": 59,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.asialiveaction v16.59 (https://asialiveaction.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "asialiveaction.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_asialiveaction.js",
+      "sha256": "88c4a4083b1bf54c95ae1a3f0cdc912a1c77cfe6b6b0b2b61843eb15f92d9fd2"
+    },
+    {
+      "manifest": {
+        "id": "es_azanimex",
+        "name": "az-animex",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.azanimex v16.7 (https://www.az-animex.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.az-animex.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_azanimex.js",
+      "sha256": "a38f492caaf57f8af449965b0980f60c716d945ad8f34f8842e9ed72ca8b91a8"
+    },
+    {
+      "manifest": {
+        "id": "es_beatzanime",
+        "name": "BeatZ Anime",
+        "version": 6,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.beatzanime v16.6 (https://www.beatz-anime.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "B",
+        "hosts": [
+          "www.beatz-anime.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_beatzanime.js",
+      "sha256": "60863e00c66284bac03d76622cf17bcae9e10eb34d2c807a09a3794a0d6b4e6f"
+    },
+    {
+      "manifest": {
+        "id": "es_cine24h",
+        "name": "Cine24h",
+        "version": 31,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.cine24h v16.31 (https://cine24h.online). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "cine24h.online"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_cine24h.js",
+      "sha256": "ee22046d6cd766ef39c83f89e2e954e6a8934c43287661e6084d5ed2697ec962"
+    },
+    {
+      "manifest": {
+        "id": "es_cinecalidad",
+        "name": "CineCalidad",
+        "version": 49,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.cinecalidad v16.49 (https://www.cinecalidad.am). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "www.cinecalidad.am"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_cinecalidad.js",
+      "sha256": "476151aa6eccfa7cc27184b323cfc1bea220db2427de61faa50c09ba75c66849"
+    },
+    {
+      "manifest": {
+        "id": "es_cineplus123",
+        "name": "Cineplus123",
+        "version": 28,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.cineplus123 v16.28 (https://cineplus123.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "cineplus123.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_cineplus123.js",
+      "sha256": "e87f9c48f2b5ae1a5ed75b0b944107a6e1c70ac3f28914e831d573861d0d0c99"
+    },
+    {
+      "manifest": {
+        "id": "es_cuevana",
+        "name": "Cuevana",
+        "version": 74,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.cuevana v16.74 (https://wv3.cuevana3.eu). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "wv3.cuevana3.eu"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_cuevana.js",
+      "sha256": "fcfe15a3e3eaecb42bfa0af5a1826b435cdf5dc38021fe6b6d14961919c2be9f"
+    },
+    {
+      "manifest": {
+        "id": "es_detodopeliculas",
+        "name": "DeTodoPeliculas",
+        "version": 31,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.detodopeliculas v16.31 (https://detodopeliculas.nu). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "D",
+        "hosts": [
+          "detodopeliculas.nu"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_detodopeliculas.js",
+      "sha256": "1b77011c2ff4752467f3a7b8baa1fee21487e84de4de0ff5254fc8517deaf604"
+    },
+    {
+      "manifest": {
+        "id": "es_doramasflix",
+        "name": "Doramasflix",
+        "version": 63,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.doramasflix v16.63 (https://doramasflix.in). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "D",
+        "hosts": [
+          "doramasflix.in"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_doramasflix.js",
+      "sha256": "91001e9baab21fe66f54215801a2357604d01a1ba96a4f96d7cf9a1014e07371"
+    },
+    {
+      "manifest": {
+        "id": "es_doramasyt",
+        "name": "Doramasyt",
+        "version": 47,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.doramasyt v16.47 (https://www.doramasyt.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "D",
+        "hosts": [
+          "www.doramasyt.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_doramasyt.js",
+      "sha256": "4bc2f55e6f71a4a7a5bba6cca7b4ff348f4f4f1d7193ae4f55bec6de7600d6b8"
+    },
+    {
+      "manifest": {
+        "id": "es_ennovelas",
+        "name": "EnNovelas",
+        "version": 32,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.ennovelas v16.32 (https://l.ennovelas-tv.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "E",
+        "hosts": [
+          "l.ennovelas-tv.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_ennovelas.js",
+      "sha256": "5eabfd2ab66b280e6e361437262a108651615500356a01e5d7ffb33393a68679"
+    },
+    {
+      "manifest": {
+        "id": "es_flixlatam",
+        "name": "FlixLatam",
+        "version": 38,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.flixlatam v16.38 (https://flixlatam.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "flixlatam.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_flixlatam.js",
+      "sha256": "6b34d04ac787f6e522fc4b21995dc6df4131a37d0184ae012eb147a7d98a4414"
+    },
+    {
+      "manifest": {
+        "id": "es_gnula",
+        "name": "Gnula",
+        "version": 60,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.gnula v16.60 (https://gnula.life). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "G",
+        "hosts": [
+          "gnula.life"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_gnula.js",
+      "sha256": "1c849bce4a771d3d7438b6a73eed26f9fa6de1c314b74ab072a1119ca78cf30b"
+    },
+    {
+      "manifest": {
+        "id": "es_hackstore",
+        "name": "Hackstore",
+        "version": 51,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.hackstore v16.51 (https://hackstore.is). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hackstore.is"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_hackstore.js",
+      "sha256": "b9f0f05aeac5006eb8ac069928abd00cfbf2de3a4e2bb56f51bc896879cc55eb"
+    },
+    {
+      "manifest": {
+        "id": "es_hentaijk",
+        "name": "Hentaijk",
+        "version": 28,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.hentaijk v16.28 (https://hentaijk.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hentaijk.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_hentaijk.js",
+      "sha256": "ba86be09c66a6801eabdca769589894d52f9eaa41aae9f3dffee7c3746925562"
+    },
+    {
+      "manifest": {
+        "id": "es_hentaila",
+        "name": "Hentaila",
+        "version": 57,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.hentaila v16.57 (https://hentaila.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hentaila.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_hentaila.js",
+      "sha256": "0e3c05f17d0193a8bc62db0758c0e1afe62920fe1f277c4f67f888b9c39f9077"
+    },
+    {
+      "manifest": {
+        "id": "es_hentaitk",
+        "name": "HentaiTk",
+        "version": 36,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.hentaitk v16.36 (https://hentaitk.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hentaitk.net"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_hentaitk.js",
+      "sha256": "755afafb01e6b83e658792aec23f34d4a0d79c4509d4a5b7190804adada1f528"
+    },
+    {
+      "manifest": {
+        "id": "es_jkanime",
+        "name": "Jkanime",
+        "version": 63,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.jkanime v16.63 (https://jkanime.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "J",
+        "hosts": [
+          "jkanime.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_jkanime.js",
+      "sha256": "55414170e5f89c95a7fdcefece316cc9202def8e141a2247e03f73c769aac3a2"
+    },
+    {
+      "manifest": {
+        "id": "es_katanime",
+        "name": "Katanime",
+        "version": 31,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.katanime v16.31 (https://katanime.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "K",
+        "hosts": [
+          "katanime.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_katanime.js",
+      "sha256": "3f0b8a015575aafdb4e79852eecb5539c5996f630ec77ca073ee447c9b18bbb9"
+    },
+    {
+      "manifest": {
+        "id": "es_lacartoons",
+        "name": "LACartoons",
+        "version": 35,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.lacartoons v16.35 (https://www.lacartoons.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "L",
+        "hosts": [
+          "www.lacartoons.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_lacartoons.js",
+      "sha256": "d2da5b2137d697ece826f9c41b6c76af254e7aba91af8089175fddb5cf504194"
+    },
+    {
+      "manifest": {
+        "id": "es_lamovie",
+        "name": "LaMovie",
+        "version": 38,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.lamovie v16.38 (https://lamovie.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "L",
+        "hosts": [
+          "lamovie.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_lamovie.js",
+      "sha256": "c8e520fa49a521b8d377629850abe51611d6c20fd69cb8711afef004995b3d0e"
+    },
+    {
+      "manifest": {
+        "id": "es_latanime",
+        "name": "Latanime",
+        "version": 52,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.latanime v16.52 (https://latanime.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "L",
+        "hosts": [
+          "latanime.org"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_latanime.js",
+      "sha256": "511df8a552aa7e4e672652af13c583cba4734cbf19d2943bc1a45a4659de8330"
+    },
+    {
+      "manifest": {
+        "id": "es_legionanime",
+        "name": "LegionAnime",
+        "version": 58,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.legionanime v16.58 (https://legionanime.club/api). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "L",
+        "hosts": [
+          "legionanime.club"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_legionanime.js",
+      "sha256": "3a00708045d3afff2773ed33bde95b884a4eeeaee420e0a827edcb335f9436a5"
+    },
+    {
+      "manifest": {
+        "id": "es_locopelis",
+        "name": "LocoPelis",
+        "version": 48,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.locopelis v16.48 (https://www.locopelis.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "L",
+        "hosts": [
+          "www.locopelis.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_locopelis.js",
+      "sha256": "34241199bec8dd5b3ce3c1dffeb082258d428961878c2d8b6708b9bd55fc93f2"
+    },
+    {
+      "manifest": {
+        "id": "es_metroseries",
+        "name": "MetroSeries",
+        "version": 40,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.metroseries v16.40 (https://www3.seriesmetro.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "www3.seriesmetro.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_metroseries.js",
+      "sha256": "5aa5fa1395ba0cea474e2caa577ce94cdc470f2217f619ead45e8791292508b7"
+    },
+    {
+      "manifest": {
+        "id": "es_mhdflix",
+        "name": "MhdFlix",
+        "version": 35,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.mhdflix v16.35 (https://ww2.mhdflix.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "ww2.mhdflix.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_mhdflix.js",
+      "sha256": "0ea4db3547740d556e42e0fbcd5147d617ada4a3e7aa447bde3218b5de67a83d"
+    },
+    {
+      "manifest": {
+        "id": "es_monoschinos",
+        "name": "MonosChinos",
+        "version": 64,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.monoschinos v16.64 (https://monoschinos.st). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "monoschinos.st"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_monoschinos.js",
+      "sha256": "6692993de3872ae8d1a1deac7f0382e937988017deb46722032352a084875933"
+    },
+    {
+      "manifest": {
+        "id": "es_mundodonghua",
+        "name": "MundoDonghua",
+        "version": 56,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.mundodonghua v16.56 (https://www.mundodonghua.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "www.mundodonghua.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_mundodonghua.js",
+      "sha256": "689a1d243ca55c04b7141486f0d88a31ebd66023e14ffb496f47f3e1b7e779c5"
+    },
+    {
+      "manifest": {
+        "id": "es_pandrama",
+        "name": "Pandrama",
+        "version": 16,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.pandrama v16.16 (https://pandrama.eu). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "P",
+        "hosts": [
+          "pandrama.eu"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_pandrama.js",
+      "sha256": "85517204675ea08574b41df39b132bcbad7420c905083dd446cb54819d551316"
+    },
+    {
+      "manifest": {
+        "id": "es_pelisforte",
+        "name": "PelisForte",
+        "version": 62,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.pelisforte v16.62 (https://www2.pelisforte.se). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "P",
+        "hosts": [
+          "www2.pelisforte.se"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_pelisforte.js",
+      "sha256": "e0b50eb938df32a8742a0751b8b76ed4a79f8d238be38dde98990ae88a1779b9"
+    },
+    {
+      "manifest": {
+        "id": "es_pelisplushd",
+        "name": "PelisPlusHD",
+        "version": 102,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.pelisplushd v16.102 (https://pelisplushd.bz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "P",
+        "hosts": [
+          "pelisplushd.bz"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_pelisplushd.js",
+      "sha256": "472f237d57083be93f26d4c3d6a0d992d75a581d09e70137d1d559d59230e1e9"
+    },
+    {
+      "manifest": {
+        "id": "es_pelisplusph",
+        "name": "PelisPlusPh",
+        "version": 103,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.pelisplusph v16.103 (https://pelisplushd.la). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "P",
+        "hosts": [
+          "pelisplushd.la"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_pelisplusph.js",
+      "sha256": "2f147a690f84497488e61b882773ceef47f94f151b7b13f3bbf183099e0db644"
+    },
+    {
+      "manifest": {
+        "id": "es_samatodenvideos",
+        "name": "Samato's Den: Videos",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.samatodenvideos v16.5 (https://samatoden.blogspot.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "samatoden.blogspot.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_samatodenvideos.js",
+      "sha256": "ad72e44583fb8fb209ae9519caefe6d9014cc3557c5d6ccbf055fa839e5ef7b6"
+    },
+    {
+      "manifest": {
+        "id": "es_serieskao",
+        "name": "SeriesKao",
+        "version": 34,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.serieskao v16.34 (https://serieskao.top). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "serieskao.top"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_serieskao.js",
+      "sha256": "d0b6b3cd6d77fbe46c7f632fb6f50a22c269966be90e79232e04c71407529429"
+    },
+    {
+      "manifest": {
+        "id": "es_sololatino",
+        "name": "SoloLatino",
+        "version": 37,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.sololatino v16.37 (https://sololatino.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "sololatino.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_sololatino.js",
+      "sha256": "f2a37d4f0dbfcc8773808ff73b4613c269c72f65d61b0e2cfd825958477fc808"
+    },
+    {
+      "manifest": {
+        "id": "es_tioanimeh",
+        "name": "TioanimeH",
+        "version": 43,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.tioanimeh v16.43 (https://tioanime.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "T",
+        "hosts": [
+          "tioanime.com",
+          "tiohentai.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_tioanimeh.js",
+      "sha256": "5b4a43c005bb03a400d451924bb371035b59a12ba7fd89a587f63e67dcb307f2"
+    },
+    {
+      "manifest": {
+        "id": "es_veohentai",
+        "name": "VeoHentai",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.veohentai v16.3 (https://veohentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "V",
+        "hosts": [
+          "veohentai.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/es_veohentai.js",
+      "sha256": "8262391c9d764cd002a425add12219db2bce0bc0108841138d9ca603f0979137"
+    },
+    {
+      "manifest": {
+        "id": "es_veranime",
+        "name": "VerAni.me",
+        "version": 14,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.veranime v16.14 (https://verani.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "V",
+        "hosts": [
+          "verani.me"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_veranime.js",
+      "sha256": "670a85057c8819c074cd1b9e4a7d015582db71c5bcfaeb4ee3dee45fd16e1816"
+    },
+    {
+      "manifest": {
+        "id": "es_veranimes",
+        "name": "VerAnimes",
+        "version": 32,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.veranimes v16.32 (https://wwv.veranimes.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "V",
+        "hosts": [
+          "wwv.veranimes.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_veranimes.js",
+      "sha256": "5a260a41486d59145d33f73ccacd57587efad46ac7d3d258aafdcf918bb13cae"
+    },
+    {
+      "manifest": {
+        "id": "es_verpelistop",
+        "name": "VerPelisTop",
+        "version": 22,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.verpelistop v16.22 (https://www1.verpelis.top). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "V",
+        "hosts": [
+          "www1.verpelis.top"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_verpelistop.js",
+      "sha256": "12ef8a8df7e309f2cea1dd88f301b5b083beff622afa0d5f16ec7dad3554083a"
+    },
+    {
+      "manifest": {
+        "id": "es_zonaleros",
+        "name": "Zonaleros",
+        "version": 28,
+        "apiVersion": 1,
+        "language": "es",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.zonaleros v16.28 (https://www.zona-leros.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "Z",
+        "hosts": [
+          "www.zona-leros.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/es_zonaleros.js",
+      "sha256": "caabb4a6b20f276c8565767972f5db616039c0e376199560b07f8f9a08d78a24"
+    },
+    {
+      "manifest": {
+        "id": "fr_animesama",
+        "name": "Anime-Sama",
+        "version": 39,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.animesama v16.39 (https://anime-sama.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anime-sama.to"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/fr_animesama.js",
+      "sha256": "e0b17db7f238367512e096e482b22e8a862890a7e16b2e9c395ceb6a74322156"
+    },
+    {
+      "manifest": {
+        "id": "fr_franime",
+        "name": "FRAnime",
+        "version": 36,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.franime v16.36 (https://franime.fr). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "franime.fr"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/fr_franime.js",
+      "sha256": "0a466f6549e7ace5b01a67e298b2a406ffe810a439f6beb94cc42443770dbfbf"
+    },
+    {
+      "manifest": {
+        "id": "fr_frenchanime",
+        "name": "French Anime",
+        "version": 40,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.frenchanime v16.40 (https://french-anime.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "french-anime.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/fr_frenchanime.js",
+      "sha256": "964a7f8e47a62210dc6152a31db2e84da13643dd6dc07c8aca4dea522575a3ad"
+    },
+    {
+      "manifest": {
+        "id": "fr_hds",
+        "name": "HDS",
+        "version": 27,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.hds v16.27 (https://on1.hds.quest). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "on1.hds.quest"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/fr_hds.js",
+      "sha256": "93393ffdd29a0395a5f6c132558018d3bb8b5119053eaa8f47fab1252a30ccc3"
+    },
+    {
+      "manifest": {
+        "id": "fr_jetanime",
+        "name": "JetAnime",
+        "version": 27,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.jetanime v16.27 (https://ssl.jetanimes.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "J",
+        "hosts": [
+          "ssl.jetanimes.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/fr_jetanime.js",
+      "sha256": "6933ab8ac935495b904555ab576c74acb3787a42bfce5861c4d051d597ee7a2f"
+    },
+    {
+      "manifest": {
+        "id": "fr_otakufr",
+        "name": "OtakuFR",
+        "version": 48,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.otakufr v16.48 (https://otakufr.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "O",
+        "hosts": [
+          "otakufr.cc"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/fr_otakufr.js",
+      "sha256": "0b913c200e6f4ac2993208f1ca9c71fc61104b5d5745f45a5891e8a66b977675"
+    },
+    {
+      "manifest": {
+        "id": "fr_voiranime",
+        "name": "Voiranime",
+        "version": 11,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.voiranime v16.11 (https://voiranime.cx). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "V",
+        "hosts": [
+          "voiranime.cx"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/fr_voiranime.js",
+      "sha256": "33cbd764b8740bc0656c03a1726724fe736583309140ae965bf4a248b64fa6ca"
+    },
+    {
+      "manifest": {
+        "id": "fr_vostfree",
+        "name": "Vostfree",
+        "version": 48,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.vostfree v16.48 (https://ipv4.vostfree.ws). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "V",
+        "hosts": [
+          "ipv4.vostfree.ws"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/fr_vostfree.js",
+      "sha256": "819cfae8f3f86a95400ee4197f5f0031dd55bb99f9434776aebf4f053ad7b025"
+    },
+    {
+      "manifest": {
+        "id": "fr_wiflix",
+        "name": "Wiflix",
+        "version": 37,
+        "apiVersion": 1,
+        "language": "fr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.wiflix v16.37 (https://flemmix.run). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "flemmix.run"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/fr_wiflix.js",
+      "sha256": "a0a5c3d998318853e4f2197667b29c3c466de32964026371789c8ec9770c6159"
+    },
+    {
+      "manifest": {
+        "id": "hi_animesaltcx",
+        "name": "AnimeSalt",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "hi",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.animesaltcx v16.3 (https://animesalt.cx). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animesalt.cx"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/hi_animesaltcx.js",
+      "sha256": "4ca96c8ad120e8d71825ab1c620d712d0f7ac5101b3229a9fd5b4e3b254d269d"
+    },
+    {
+      "manifest": {
+        "id": "hi_desidubanime",
+        "name": "DesiDubAnime",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "hi",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.desidubanime v16.2 (https://www.desidubanime.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "D",
+        "hosts": [
+          "www.desidubanime.me"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/hi_desidubanime.js",
+      "sha256": "fd87dbfc2aa041778eba8e19d8d7bead4eedd39316ee100fcc7f7b04bb46cfe3"
+    },
+    {
+      "manifest": {
+        "id": "hi_subdubanime",
+        "name": "SubDubAnime",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "hi",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.subdubanime v16.2 (https://www.subdubanime.site). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "www.subdubanime.site"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/hi_subdubanime.js",
+      "sha256": "8534f86dbf420123b5b76cc4bf3774702802d42117178c9b55306201d335b7b7"
+    },
+    {
+      "manifest": {
+        "id": "hi_tooniboy",
+        "name": "Tooniboy",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "hi",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.tooniboy v16.3 (https://tooniboy.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "T",
+        "hosts": [
+          "tooniboy.xyz"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/hi_tooniboy.js",
+      "sha256": "13f7f3320ebfc25b3f355c0b9e534feb72df2ea9ddfc1630d8e250bc9e848711"
+    },
+    {
+      "manifest": {
+        "id": "hi_watchanimeworld",
+        "name": "WatchAnimeWorld",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "hi",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.watchanimeworld v16.12 (https://watchanimeworld.ro). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "W",
+        "hosts": [
+          "watchanimeworld.ro"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/hi_watchanimeworld.js",
+      "sha256": "19c1e3b060e9ab6cd8bb0f1b3c7d1608d135779ab2792217896bfa411dbcbce5"
+    },
+    {
+      "manifest": {
+        "id": "hi_yomovies",
+        "name": "YoMovies",
+        "version": 40,
+        "apiVersion": 1,
+        "language": "hi",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.yomovies v16.40 (https://yomovies.academy). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "Y",
+        "hosts": [
+          "yomovies.academy"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/hi_yomovies.js",
+      "sha256": "838c9b7501dfaf8751a0361b32b45d55a079e2e1242b88f6473fa9e587b02efe"
+    },
+    {
+      "manifest": {
+        "id": "id_animeindo",
+        "name": "AnimeIndo",
+        "version": 38,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.animeindo v16.38 (https://animeindo.skin). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animeindo.skin"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_animeindo.js",
+      "sha256": "5f5e5c2aeb6aa835b4c9942a5c578628769f5d480b4e368afa33abe15b221907"
+    },
+    {
+      "manifest": {
+        "id": "id_kuramanime",
+        "name": "Kuramanime",
+        "version": 29,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.kuramanime v16.29 (https://v20.kuramanime.ing). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "K",
+        "hosts": [
+          "v20.kuramanime.ing"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_kuramanime.js",
+      "sha256": "536c15dd4888f8da6ce154742f37b57e304f89f81e03890a650553424ca128d1"
+    },
+    {
+      "manifest": {
+        "id": "id_kuronime",
+        "name": "Kuronime",
+        "version": 17,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.kuronime v16.17 (https://kuronime.sbs). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "K",
+        "hosts": [
+          "kuronime.sbs"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_kuronime.js",
+      "sha256": "de5d7505501120cc23657e3dd28c64bc5227d4594cfc9ed9dbe6fd743ca49a20"
+    },
+    {
+      "manifest": {
+        "id": "id_minioppai",
+        "name": "MiniOppai",
+        "version": 23,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.minioppai v16.23 (https://minioppai.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "minioppai.org"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/id_minioppai.js",
+      "sha256": "b791243ea5ce6a3456a1df1763991f5e1cbb0b8b0d6f68d28d5d9827db12e8f1"
+    },
+    {
+      "manifest": {
+        "id": "id_nimegami",
+        "name": "NimeGami",
+        "version": 9,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.nimegami v16.9 (https://nimegami.id). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "N",
+        "hosts": [
+          "nimegami.id"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_nimegami.js",
+      "sha256": "18c66481db4f18a3534ea0ecb8c0253a42887ee4628c7bed56349557b489de72"
+    },
+    {
+      "manifest": {
+        "id": "id_oploverz",
+        "name": "Oploverz",
+        "version": 33,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.oploverz v16.33 (https://aku.oploverz.diy). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "O",
+        "hosts": [
+          "aku.oploverz.diy"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_oploverz.js",
+      "sha256": "9031f509d27fd397f394f66bdde466aefc99d39c1845a4ec22e45f1f3abc6876"
+    },
+    {
+      "manifest": {
+        "id": "id_otakudesu",
+        "name": "OtakuDesu",
+        "version": 49,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.otakudesu v16.49 (https://otakudesu.blog). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "O",
+        "hosts": [
+          "otakudesu.blog"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_otakudesu.js",
+      "sha256": "0ae8e873d27dd5f6b74a311970b9eef7e05fd9145c954afa2bddcb9818eac1b1"
+    },
+    {
+      "manifest": {
+        "id": "id_samehadaku",
+        "name": "Samehadaku",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "id",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.samehadaku v16.12 (https://v2.samehadaku.how). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "v2.samehadaku.how"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/id_samehadaku.js",
+      "sha256": "3a2cc15d2627f1caa76a1eb76442f46c55239a8e3da4bd5446c176eab7afb571"
+    },
+    {
+      "manifest": {
+        "id": "it_animesaturn",
+        "name": "Anime Saturn",
+        "version": 19,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.animesaturn v16.19 (https://www.animesaturn.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.animesaturn.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_animesaturn.js",
+      "sha256": "aaf5f34b9d33a74a629b674b1327f75f70392423abcfefabbf58255eb83bf58a"
+    },
+    {
+      "manifest": {
+        "id": "it_animeunity",
+        "name": "AnimeUnity",
+        "version": 11,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.animeunity v16.11 (https://animeunity.cx). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animeunity.cx"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_animeunity.js",
+      "sha256": "788f5d8e236ee355d041caa5a4d2a7af840cb87103ee2c94f7d53b19200a38a6"
+    },
+    {
+      "manifest": {
+        "id": "it_animeworld",
+        "name": "ANIMEWORLD.tv",
+        "version": 66,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.animeworld v16.66 (https://www.animeworld.ac). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.animeworld.ac"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_animeworld.js",
+      "sha256": "aa0642a1d10b272a8ec4494328e8c2f1d9ed1506b91bc03932c400eb6dfe96bf"
+    },
+    {
+      "manifest": {
+        "id": "it_aniplay",
+        "name": "AniPlay",
+        "version": 25,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.aniplay v16.25 (https://aniplay.co). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "aniplay.co"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_aniplay.js",
+      "sha256": "1583093ac727dec63b66059252d916360d5c7937348bb12e439ebf0dba9f0b04"
+    },
+    {
+      "manifest": {
+        "id": "it_hentaisaturn",
+        "name": "Hentai Saturn",
+        "version": 9,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.hentaisaturn v16.9 (https://hentaisaturn.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hentaisaturn.tv"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/it_hentaisaturn.js",
+      "sha256": "cfd64fa03c8800dbc1d28645d520f927ca9d07b090e006384fb28597c4ba03e0"
+    },
+    {
+      "manifest": {
+        "id": "it_toonitalia",
+        "name": "Toonitalia",
+        "version": 42,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.toonitalia v16.42 (https://toonitalia.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "T",
+        "hosts": [
+          "toonitalia.xyz"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_toonitalia.js",
+      "sha256": "56292c2ba0f81b2b00ce5ec39bf05bdfafa0be179dead63faf98924a9001b614"
+    },
+    {
+      "manifest": {
+        "id": "it_vvvvid",
+        "name": "VVVVID",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "it",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.vvvvid v16.3 (https://www.vvvvid.it). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "V",
+        "hosts": [
+          "www.vvvvid.it"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/it_vvvvid.js",
+      "sha256": "99c0c32ef64990c74fd332b517cc3f5c10d066ef0cb74393fa55f78616c9db42"
+    },
+    {
+      "manifest": {
+        "id": "ko_aniweek",
+        "name": "Aniweek",
+        "version": 23,
+        "apiVersion": 1,
+        "language": "ko",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ko.aniweek v16.23 (https://a101.aniweek.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "a101.aniweek.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ko_aniweek.js",
+      "sha256": "46c99dc087acdc6297d07ddf3e5f9cede8db3dbd0e2ea3ea25022efb4515cdd1"
+    },
+    {
+      "manifest": {
+        "id": "pl_docchi",
+        "name": "Docchi",
+        "version": 27,
+        "apiVersion": 1,
+        "language": "pl",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pl.docchi v16.27 (https://docchi.pl). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "D",
+        "hosts": [
+          "docchi.pl"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pl_docchi.js",
+      "sha256": "ffec789345ceb176edcd2f9404e32a7841c3d41375d710ff4ed0aaccec0fbcf8"
+    },
+    {
+      "manifest": {
+        "id": "pl_ogladajanime",
+        "name": "OgladajAnime",
+        "version": 8,
+        "apiVersion": 1,
+        "language": "pl",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pl.ogladajanime v16.8 (https://ogladajanime.pl). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "O",
+        "hosts": [
+          "ogladajanime.pl"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pl_ogladajanime.js",
+      "sha256": "a37760da536bdfb3be8dbbf77f61143a90345848c12ee815daffe4f8c0335c6c"
+    },
+    {
+      "manifest": {
+        "id": "pt_animefire",
+        "name": "Anime Fire",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animefire v16.12 (https://animefire.one). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animefire.one"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_animefire.js",
+      "sha256": "c4e8ebec6985b6849124e0642b66e5c704453b180b8f832a5e5c75829e6a4a9e"
+    },
+    {
+      "manifest": {
+        "id": "pt_animeito",
+        "name": "AnimeIto",
+        "version": 21,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animeito v16.21 (https://animesonline.io). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animesonline.io"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_animeito.js",
+      "sha256": "698b1c4ed6090cdbc4ddab0c82c87886f7f68c726e534bb28b06314568133a4f"
+    },
+    {
+      "manifest": {
+        "id": "pt_animeplayer",
+        "name": "AnimePlayer",
+        "version": 14,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animeplayer v16.14 (https://anreyalp.vip). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anreyalp.vip"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_animeplayer.js",
+      "sha256": "028ca445798162fcc63380fa8f9c45716792ea55f37753c3e62621bcfc6d7501"
+    },
+    {
+      "manifest": {
+        "id": "pt_animeq",
+        "name": "AnimeQ",
+        "version": 13,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animeq v16.13 (https://animeq.cloud). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animeq.cloud"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_animeq.js",
+      "sha256": "1349726c0847394d5c2300ca4bdb9b3f12a81fc2eb3ef3a3a727dd5d6639c54f"
+    },
+    {
+      "manifest": {
+        "id": "pt_animesdigital",
+        "name": "Animes Digital",
+        "version": 12,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesdigital v16.12 (https://animesdigital.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animesdigital.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_animesdigital.js",
+      "sha256": "271841e4a98088aecd8968f0a5ad5d65a35cb9efcc6e4cc24c15b46b9698793c"
+    },
+    {
+      "manifest": {
+        "id": "pt_animesdrive",
+        "name": "AnimesDrive",
+        "version": 15,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesdrive v16.15 (https://animesdrive.cloud). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animesdrive.cloud"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_animesdrive.js",
+      "sha256": "db93b8b3363bcd7a30c8120f026ee2d5aba6b151ad180c0a4c5444d4815812db"
+    },
+    {
+      "manifest": {
+        "id": "pt_animesfhd",
+        "name": "AnimesFHD",
+        "version": 2,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesfhd v16.2 (https://animesfhd.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animesfhd.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_animesfhd.js",
+      "sha256": "72fd5f9bede3bc535bb2ae63f1b9bd2dbe50ff1dc4fff00b5cf073531fa1bc22"
+    },
+    {
+      "manifest": {
+        "id": "pt_animesonlinecc",
+        "name": "Animes Online CC",
+        "version": 11,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesonlinecc v16.11 (https://animesonlinecc.to). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animesonlinecc.to"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_animesonlinecc.js",
+      "sha256": "ef2e711e0c7a207347a7b8f26b944cea65bf5e023dd661426b1a8b27cecfcc22"
+    },
+    {
+      "manifest": {
+        "id": "pt_animesonlinecloud",
+        "name": "AnimesOnlineCloud",
+        "version": 14,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesonlinecloud v16.14 (https://animesonline.cloud). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animesonline.cloud"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_animesonlinecloud.js",
+      "sha256": "6b106f7041cf654d25b79072cff7c2c223927991b4f85f60500c4ba59cda0ce5"
+    },
+    {
+      "manifest": {
+        "id": "pt_anitube",
+        "name": "Anitube",
+        "version": 34,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.anitube v16.34 (https://www.anitube.vip). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.anitube.vip"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_anitube.js",
+      "sha256": "188248e76347e17198523d184a4e396c77cf3115b2d5b8e25469a2bdce9116e6"
+    },
+    {
+      "manifest": {
+        "id": "pt_betteranimeio",
+        "name": "BetterAnimeIo",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.betteranimeio v16.7 (https://betteranime.io). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "B",
+        "hosts": [
+          "betteranime.io"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_betteranimeio.js",
+      "sha256": "ca08c1b76901601bef851704d66dc5c0a1da7a56feca8e3f8c6bcb677eeb7e68"
+    },
+    {
+      "manifest": {
+        "id": "pt_dattebayobr",
+        "name": "DattebayoBR",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.dattebayobr v16.3 (https://www.dattebayo-br.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "D",
+        "hosts": [
+          "www.dattebayo-br.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_dattebayobr.js",
+      "sha256": "389b9df9ed49abc41e2378a071bae5c050fd29d5ce390a29cf1677910895318a"
+    },
+    {
+      "manifest": {
+        "id": "pt_donghuanosekai",
+        "name": "Donghua no Sekai",
+        "version": 6,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.donghuanosekai v16.6 (https://donghuanosekai.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "D",
+        "hosts": [
+          "donghuanosekai.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_donghuanosekai.js",
+      "sha256": "fd38a30ee80821321ea9b69dd87411324e29d36ca47a58986a3f50b2dfc3c2cf"
+    },
+    {
+      "manifest": {
+        "id": "pt_funanimetv",
+        "name": "Fun Anime TV",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.funanimetv v16.4 (https://betterclass.click). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "F",
+        "hosts": [
+          "betterclass.click"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/pt_funanimetv.js",
+      "sha256": "7c457604a97bc1b103bac15904b80240a29b6df43ce406b54df340c1ef04363d"
+    },
+    {
+      "manifest": {
+        "id": "pt_goyabu",
+        "name": "Goyabu",
+        "version": 10,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.goyabu v16.10 (https://goyabu.io). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "G",
+        "hosts": [
+          "goyabu.io"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_goyabu.js",
+      "sha256": "949961b2b236e3cdd5106d9f61c0b4a13fc1dc016f2cfcea822c08094d39e81d"
+    },
+    {
+      "manifest": {
+        "id": "pt_meusanimes",
+        "name": "Meus Animes",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.meusanimes v16.4 (https://meusanimes.blog). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "meusanimes.blog"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_meusanimes.js",
+      "sha256": "dcc43298984f5cd5c0ed1ac939546c5c8025b86bd87192911d7dd3c37cfd802d"
+    },
+    {
+      "manifest": {
+        "id": "pt_muitohentai",
+        "name": "Muito Hentai",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.muitohentai v16.4 (https://www.muitohentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "M",
+        "hosts": [
+          "www.muitohentai.com"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_muitohentai.js",
+      "sha256": "1e75c0ce86cd964837d6b47e95ea16dfc66450189fc71b7218cd7eee02c6350a"
+    },
+    {
+      "manifest": {
+        "id": "pt_pifansubs",
+        "name": "Pi Fansubs",
+        "version": 40,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.pifansubs v16.40 (https://pifansubs.club). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "P",
+        "hosts": [
+          "pifansubs.club"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_pifansubs.js",
+      "sha256": "0ca210e43cb2ac63363d679a6b115a7368a55bef094d7182574e42e3b319553a"
+    },
+    {
+      "manifest": {
+        "id": "pt_smartanimes",
+        "name": "SmartAnimes",
+        "version": 13,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.smartanimes v16.13 (https://smartanimes.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "smartanimes.net"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_smartanimes.js",
+      "sha256": "6f9000afeadab48b09e1fbc02431f5d164a99d5a2299519b5cbf7e86b80e3f19"
+    },
+    {
+      "manifest": {
+        "id": "pt_sushianimes",
+        "name": "SushiAnimes",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "pt-br",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.sushianimes v16.5 (https://sushianimes.com.br). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "S",
+        "hosts": [
+          "sushianimes.com.br"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/pt_sushianimes.js",
+      "sha256": "bf9e237ca1ee4718160f82dfcfdac7391961352e93ec0dac27c3bf6b8982a13b"
+    },
+    {
+      "manifest": {
+        "id": "ru_animego",
+        "name": "AnimeGO.studio",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "ru",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.animego v16.4 (https://animego.studio). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animego.studio"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ru_animego.js",
+      "sha256": "0201c7fe6e1e8515ec23feb789587f5c5df613892d839c641731079327b815f0"
+    },
+    {
+      "manifest": {
+        "id": "ru_animelib",
+        "name": "Animelib",
+        "version": 22,
+        "apiVersion": 1,
+        "language": "ru",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.animelib v16.22 (https://animelib.org/ru). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animelib.org"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/ru_animelib.js",
+      "sha256": "aac4ae06a1da61cae5449e6ba2de02ebd9fec603de6963acd634e497a6ced4e8"
+    },
+    {
+      "manifest": {
+        "id": "ru_animevost",
+        "name": "Animevost",
+        "version": 13,
+        "apiVersion": 1,
+        "language": "ru",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.animevost v16.13 (https://animevost.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animevost.org",
+          "v14.vost.pw"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ru_animevost.js",
+      "sha256": "90de9cc7e4c425c681e72f524b348c046b0a60a7c993c3e315882eebe39ce484"
+    },
+    {
+      "manifest": {
+        "id": "ru_jutsu",
+        "name": "Jutsu TV",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "ru",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.jutsu v16.5 (https://jutsu.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "J",
+        "hosts": [
+          "jutsu.tv"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ru_jutsu.js",
+      "sha256": "b784e31bd5d1f3b783c2efbe8ce4cddf1fd392302a162608848ebd87a916450d"
+    },
+    {
+      "manifest": {
+        "id": "ru_rezka",
+        "name": "HDRezka",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "ru",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.rezka v16.3 (https://hdrezka.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hdrezka.me"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ru_rezka.js",
+      "sha256": "1500391d08aa1dd0130b477dd75eeff1534791c4c6c743bad6abab40356b6dec"
+    },
+    {
+      "manifest": {
+        "id": "ru_yummyanime",
+        "name": "YummyAnime",
+        "version": 7,
+        "apiVersion": 1,
+        "language": "ru",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.yummyanime v16.7 (https://ru.yummyani.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "Y",
+        "hosts": [
+          "ru.yummyani.me"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/ru_yummyanime.js",
+      "sha256": "f0eb2206755a713d70ce6adc9f5773350fd3ff58fb92261072b3ca23bfef6db8"
+    },
+    {
+      "manifest": {
+        "id": "sr_animebalkan",
+        "name": "AnimeBalkan",
+        "version": 24,
+        "apiVersion": 1,
+        "language": "sr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.sr.animebalkan v16.24 (https://animebalkan.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animebalkan.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/sr_animebalkan.js",
+      "sha256": "0fcd0a29ac5ebff359a46f651bceeaeae40b4169217bc8479f24eae107eb8d1e"
+    },
+    {
+      "manifest": {
+        "id": "sr_animesrbija",
+        "name": "Anime Srbija",
+        "version": 27,
+        "apiVersion": 1,
+        "language": "sr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.sr.animesrbija v16.27 (https://www.animesrbija.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "www.animesrbija.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/sr_animesrbija.js",
+      "sha256": "a5cd2c7a40e7877a623ad83c9892a84d02eea1d6c5b4e740eaa64365eb928768"
+    },
+    {
+      "manifest": {
+        "id": "tr_animeler",
+        "name": "Animeler",
+        "version": 42,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.tr.animeler v16.42 (https://animeler.pw). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "animeler.pw"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/tr_animeler.js",
+      "sha256": "826379d6219b8dea5d35b4f8a6fb600d43545e04f79191c1beff11a10ad57d0d"
+    },
+    {
+      "manifest": {
+        "id": "tr_anizm",
+        "name": "Anizm",
+        "version": 53,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.tr.anizm v16.53 (https://anizm.net). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "anizm.net"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/tr_anizm.js",
+      "sha256": "a3a253f896924eeedb23437091207d6b12e7fdd6d59d8a60c53178120168965f"
+    },
+    {
+      "manifest": {
+        "id": "tr_asyaanimeleri",
+        "name": "AsyaAnimeleri",
+        "version": 33,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.tr.asyaanimeleri v16.33 (https://asyaanimeleri.top). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "A",
+        "hosts": [
+          "asyaanimeleri.top"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/tr_asyaanimeleri.js",
+      "sha256": "3d366dc3315050d1899fe9a535702e39d1a8743d55a1a72a8f66e59f348d0e98"
+    },
+    {
+      "manifest": {
+        "id": "tr_tranimeci",
+        "name": "TRAnimeCI",
+        "version": 13,
+        "apiVersion": 1,
+        "language": "tr",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.tr.tranimeci v16.13 (https://tranimaci.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "T",
+        "hosts": [
+          "tranimaci.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/tr_tranimeci.js",
+      "sha256": "d81778887371291c28200524643aeefdfe88fbdc2f3cc7d52d3f5dbe714e0573"
+    },
+    {
+      "manifest": {
+        "id": "uk_uakino",
+        "name": "UAKino",
+        "version": 8,
+        "apiVersion": 1,
+        "language": "uk",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.uk.uakino v16.8 (https://uakino.best). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "U",
+        "hosts": [
+          "uakino.best"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/uk_uakino.js",
+      "sha256": "6ffe712af68d64a4aec5ff31fc8e4878c86b8628da88ca8709386e04913486d5"
+    },
+    {
+      "manifest": {
+        "id": "uk_ufdub",
+        "name": "UFDub",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "uk",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.uk.ufdub v16.3 (https://ufdub.com/anime). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "U",
+        "hosts": [
+          "ufdub.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/uk_ufdub.js",
+      "sha256": "c251ddfa97fe694443a3d0dd765ae5746a3bd28255808f6cfe6c97885fa0edcc"
+    },
+    {
+      "manifest": {
+        "id": "zh_cycity",
+        "name": "Cycity",
+        "version": 5,
+        "apiVersion": 1,
+        "language": "zh",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.cycity v16.5 (https://www.cycani.org). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "C",
+        "hosts": [
+          "www.cycani.org"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/zh_cycity.js",
+      "sha256": "4ac7c377799d7bc38566a0c9b1edf38a17f8bef19c331a7fd2cfc3d8dea6da93"
+    },
+    {
+      "manifest": {
+        "id": "zh_hanime1",
+        "name": "Hanime1.me",
+        "version": 9,
+        "apiVersion": 1,
+        "language": "zh",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.hanime1 v16.9 (https://hanime1.me). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "H",
+        "hosts": [
+          "hanime1.me"
+        ],
+        "minRequestIntervalMs": 500,
+        "adult": true
+      },
+      "script": "built/zh_hanime1.js",
+      "sha256": "83294d60eedbd7ce4d0b2201d0b01131a31bccfcb48bee4bc2353a809ade5a99"
+    },
+    {
+      "manifest": {
+        "id": "zh_iyf",
+        "name": "iyf",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "zh",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.iyf v16.3 (https://www.iyf.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "I",
+        "hosts": [
+          "www.iyf.tv"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/zh_iyf.js",
+      "sha256": "afc11d5ecda260392bb3065c5c2a13691ddb98d4ef9ec2073cf6ebec14e5bc43"
+    },
+    {
+      "manifest": {
+        "id": "zh_nivod",
+        "name": "Nivod",
+        "version": 3,
+        "apiVersion": 1,
+        "language": "zh",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.nivod v16.3 (https://www.nivod.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "N",
+        "hosts": [
+          "www.nivod.cc"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/zh_nivod.js",
+      "sha256": "25df52c59572ebee94613b8a53e07e51008d83139715788dae53cbec30149469"
+    },
+    {
+      "manifest": {
+        "id": "zh_xfani",
+        "name": "Xfani",
+        "version": 10,
+        "apiVersion": 1,
+        "language": "zh",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.xfani v16.10 (https://anime.xifanacg.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "X",
+        "hosts": [
+          "anime.xifanacg.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/zh_xfani.js",
+      "sha256": "ae1a7958f26967ce6e566a86efa33eae2d7e62b3dfc8629482a36918a04935ec"
+    },
+    {
+      "manifest": {
+        "id": "zh_xiaoxintv",
+        "name": "Xiaoxintv",
+        "version": 4,
+        "apiVersion": 1,
+        "language": "zh",
+        "types": [
+          "anime"
+        ],
+        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.xiaoxintv v16.4 (https://ibaotv.com). Original APK is Kotlin; JS scraper not yet implemented.",
+        "author": "Yuzono (converted stub)",
+        "icon": "X",
+        "hosts": [
+          "ibaotv.com"
+        ],
+        "minRequestIntervalMs": 500
+      },
+      "script": "built/zh_xiaoxintv.js",
+      "sha256": "eeaa6edf295a564692540b31182421ec63e1424fb61eb3f03235e588a6b410b4"
+    }
+  ]
+}

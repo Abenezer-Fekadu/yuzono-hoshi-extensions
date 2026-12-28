@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_franime",
+  "name": "FRAnime",
+  "version": 36,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.franime v16.36 (https://franime.fr). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "F",
+  "hosts": [
+    "franime.fr"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

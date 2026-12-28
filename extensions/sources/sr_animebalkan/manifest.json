@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "sr_animebalkan",
+  "name": "AnimeBalkan",
+  "version": 24,
+  "apiVersion": 1,
+  "language": "sr",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.sr.animebalkan v16.24 (https://animebalkan.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "animebalkan.org"
+  ],
+  "minRequestIntervalMs": 500
+}

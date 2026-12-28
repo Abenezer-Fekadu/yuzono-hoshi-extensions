@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_animeunity",
+  "name": "AnimeUnity",
+  "version": 11,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.animeunity v16.11 (https://animeunity.cx). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "animeunity.cx"
+  ],
+  "minRequestIntervalMs": 500
+}

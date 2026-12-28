@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_anichi",
+  "name": "Anichi",
+  "version": 16,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anichi v16.16 (https://anichi.cz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "anichi.cz"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

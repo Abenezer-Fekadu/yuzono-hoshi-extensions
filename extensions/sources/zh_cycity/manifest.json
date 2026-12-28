@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_cycity",
+  "name": "Cycity",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.cycity v16.5 (https://www.cycani.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "www.cycani.org"
+  ],
+  "minRequestIntervalMs": 500
+}

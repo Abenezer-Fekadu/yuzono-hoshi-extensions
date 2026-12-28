@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_hahomoe",
+  "name": "haho.moe",
+  "version": 13,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hahomoe v16.13 (https://haho.moe). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "haho.moe"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

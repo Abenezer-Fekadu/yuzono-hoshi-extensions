@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_yummyanime",
+  "name": "YummyAnime",
+  "version": 7,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.yummyanime v16.7 (https://ru.yummyani.me). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "Y",
+  "hosts": [
+    "ru.yummyani.me"
+  ],
+  "minRequestIntervalMs": 500
+}

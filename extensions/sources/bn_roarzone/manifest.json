@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "bn_roarzone",
+  "name": "RoarZone",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "bn",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.roarzone v16.2 (https://play.roarzone.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "play.roarzone.net"
+  ],
+  "minRequestIntervalMs": 500
+}

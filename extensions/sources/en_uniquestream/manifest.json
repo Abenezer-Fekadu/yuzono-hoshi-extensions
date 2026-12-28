@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_uniquestream",
+  "name": "UniqueStream",
+  "version": 12,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.uniquestream v16.12 (https://anime.uniquestream.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "U",
+  "hosts": [
+    "anime.uniquestream.net"
+  ],
+  "minRequestIntervalMs": 500
+}

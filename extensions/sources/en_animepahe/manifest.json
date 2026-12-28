@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_animepahe",
+  "name": "AnimePahe",
+  "version": 61,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animepahe v16.61 (https://animepahe.pw). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "animepahe.pw"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

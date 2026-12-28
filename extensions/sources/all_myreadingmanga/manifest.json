@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_myreadingmanga",
+  "name": "MyReadingManga",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "ar",
+    "id",
+    "bg",
+    "zh-hk",
+    "zh",
+    "zh-tw",
+    "cs",
+    "da",
+    "en",
+    "fil",
+    "fi",
+    "nl",
+    "fr",
+    "de",
+    "el",
+    "he",
+    "hi",
+    "hu",
+    "it",
+    "ja",
+    "ko",
+    "ms",
+    "no",
+    "pl",
+    "pt-br",
+    "ro",
+    "ru",
+    "es",
+    "sv",
+    "th",
+    "tr",
+    "vi"
+  ],
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.myreadingmanga v16.5 (https://myreadingmanga.info). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "myreadingmanga.info"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

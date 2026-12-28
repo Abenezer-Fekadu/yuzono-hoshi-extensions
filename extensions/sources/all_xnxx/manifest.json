@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_xnxx",
+  "name": "Xnxx",
+  "version": 6,
+  "apiVersion": 1,
+  "language": "all",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.xnxx v16.6 (https://www.xnxx.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "X",
+  "hosts": [
+    "www.xnxx.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

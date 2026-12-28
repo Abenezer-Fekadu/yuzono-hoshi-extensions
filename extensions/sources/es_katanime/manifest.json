@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_katanime",
+  "name": "Katanime",
+  "version": 31,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.katanime v16.31 (https://katanime.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "K",
+  "hosts": [
+    "katanime.net"
+  ],
+  "minRequestIntervalMs": 500
+}

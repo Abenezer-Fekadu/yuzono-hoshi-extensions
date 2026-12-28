@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_cineplus123",
+  "name": "Cineplus123",
+  "version": 28,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.cineplus123 v16.28 (https://cineplus123.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "cineplus123.org"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_moviewala",
+  "name": "Moviewala",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.moviewala v16.1 (https://moviewala.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "moviewala.tv"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

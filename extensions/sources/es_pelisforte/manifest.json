@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_pelisforte",
+  "name": "PelisForte",
+  "version": 62,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.pelisforte v16.62 (https://www2.pelisforte.se). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "P",
+  "hosts": [
+    "www2.pelisforte.se"
+  ],
+  "minRequestIntervalMs": 500
+}

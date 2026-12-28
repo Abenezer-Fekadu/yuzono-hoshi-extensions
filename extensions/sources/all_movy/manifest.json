@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_movy",
+  "name": "Movy",
+  "version": 6,
+  "apiVersion": 1,
+  "language": "all",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.movy v16.6 (https://www.movy.sx). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "www.movy.sx"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_bingr",
+  "name": "Bingr",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.bingr v16.1 (https://bingr.ac). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "bingr.ac"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

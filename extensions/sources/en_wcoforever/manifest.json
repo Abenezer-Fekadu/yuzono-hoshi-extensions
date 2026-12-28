@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_wcoforever",
+  "name": "WcoForever",
+  "version": 13,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcoforever v16.13 (https://www.wcoforever.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "W",
+  "hosts": [
+    "www.wcoforever.net"
+  ],
+  "minRequestIntervalMs": 500
+}

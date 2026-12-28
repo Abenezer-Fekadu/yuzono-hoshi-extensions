@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_pifansubs",
+  "name": "Pi Fansubs",
+  "version": 40,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.pifansubs v16.40 (https://pifansubs.club). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "P",
+  "hosts": [
+    "pifansubs.club"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_beatzanime",
+  "name": "BeatZ Anime",
+  "version": 6,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.beatzanime v16.6 (https://www.beatz-anime.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "www.beatz-anime.net"
+  ],
+  "minRequestIntervalMs": 500
+}

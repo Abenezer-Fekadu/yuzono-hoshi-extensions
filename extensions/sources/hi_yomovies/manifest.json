@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "hi_yomovies",
+  "name": "YoMovies",
+  "version": 40,
+  "apiVersion": 1,
+  "language": "hi",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.yomovies v16.40 (https://yomovies.academy). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "Y",
+  "hosts": [
+    "yomovies.academy"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

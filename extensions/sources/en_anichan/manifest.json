@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_anichan",
+  "name": "AniChan",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anichan v16.1 (https://anichan.to). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "anichan.to"
+  ],
+  "minRequestIntervalMs": 500
+}

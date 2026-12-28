@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_animevost",
+  "name": "Animevost",
+  "version": 13,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.animevost v16.13 (https://animevost.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "animevost.org",
+    "v14.vost.pw"
+  ],
+  "minRequestIntervalMs": 500
+}

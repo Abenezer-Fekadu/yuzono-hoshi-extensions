@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_donghuastream",
+  "name": "DonghuaStream",
+  "version": 36,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.donghuastream v16.36 (https://donghuastream.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "donghuastream.org"
+  ],
+  "minRequestIntervalMs": 500
+}

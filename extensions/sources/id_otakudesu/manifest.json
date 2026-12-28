@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_otakudesu",
+  "name": "OtakuDesu",
+  "version": 49,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.otakudesu v16.49 (https://otakudesu.blog). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "O",
+  "hosts": [
+    "otakudesu.blog"
+  ],
+  "minRequestIntervalMs": 500
+}

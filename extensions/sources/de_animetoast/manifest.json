@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "de_animetoast",
+  "name": "AnimeToast",
+  "version": 42,
+  "apiVersion": 1,
+  "language": "de",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.animetoast v16.42 (https://www.animetoast.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "www.animetoast.cc"
+  ],
+  "minRequestIntervalMs": 500
+}

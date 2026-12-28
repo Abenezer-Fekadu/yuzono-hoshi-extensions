@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_yfantasy",
+  "name": "YFantasy",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "all",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.yfantasy v16.5 (https://yfantasy.me). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "Y",
+  "hosts": [
+    "yfantasy.me"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

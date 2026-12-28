@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_hanime1",
+  "name": "Hanime1.me",
+  "version": 9,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.hanime1 v16.9 (https://hanime1.me). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hanime1.me"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

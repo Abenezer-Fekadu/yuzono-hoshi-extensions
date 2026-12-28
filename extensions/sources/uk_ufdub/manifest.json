@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "uk_ufdub",
+  "name": "UFDub",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "uk",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.uk.ufdub v16.3 (https://ufdub.com/anime). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "U",
+  "hosts": [
+    "ufdub.com"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_latanime",
+  "name": "Latanime",
+  "version": 52,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.latanime v16.52 (https://latanime.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "latanime.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_streamingcommunity",
+  "name": "StreamingCommunity",
+  "version": 27,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "it"
+  ],
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.streamingcommunity v16.27 (https://streamingunity.day). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "streamingunity.day"
+  ],
+  "minRequestIntervalMs": 500
+}

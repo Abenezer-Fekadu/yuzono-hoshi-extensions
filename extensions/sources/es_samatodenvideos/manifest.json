@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_samatodenvideos",
+  "name": "Samato's Den: Videos",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.samatodenvideos v16.5 (https://samatoden.blogspot.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "samatoden.blogspot.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

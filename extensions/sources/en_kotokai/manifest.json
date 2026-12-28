@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_kotokai",
+  "name": "AnimeKai (Unoriginal)",
+  "version": 16,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kotokai v16.16 (https://animekaitv.to). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "animekaitv.to"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

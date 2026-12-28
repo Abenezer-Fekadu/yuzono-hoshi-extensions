@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "bg_filmifen",
+  "name": "FilmiFen",
+  "version": 7,
+  "apiVersion": 1,
+  "language": "bg",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bg.filmifen v16.7 (https://filmifen.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "F",
+  "hosts": [
+    "filmifen.com"
+  ],
+  "minRequestIntervalMs": 500
+}

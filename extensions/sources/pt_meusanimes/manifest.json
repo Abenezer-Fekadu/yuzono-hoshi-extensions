@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_meusanimes",
+  "name": "Meus Animes",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.meusanimes v16.4 (https://meusanimes.blog). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "meusanimes.blog"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

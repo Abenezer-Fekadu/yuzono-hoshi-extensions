@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_supjav",
+  "name": "SupJav",
+  "version": 36,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "en",
+    "ja",
+    "zh"
+  ],
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.supjav v16.36 (https://supjav.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "supjav.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_animelib",
+  "name": "Animelib",
+  "version": 22,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.animelib v16.22 (https://animelib.org/ru). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "animelib.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

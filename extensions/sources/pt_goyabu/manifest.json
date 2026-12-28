@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_goyabu",
+  "name": "Goyabu",
+  "version": 10,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.goyabu v16.10 (https://goyabu.io). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "G",
+  "hosts": [
+    "goyabu.io"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

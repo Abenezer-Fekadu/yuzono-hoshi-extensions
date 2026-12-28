@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_kimoitv",
+  "name": "KimoiTV",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kimoitv v16.3 (https://kimoitv.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "K",
+  "hosts": [
+    "kimoitv.com"
+  ],
+  "minRequestIntervalMs": 500
+}

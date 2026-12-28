@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_betteranimeio",
+  "name": "BetterAnimeIo",
+  "version": 7,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.betteranimeio v16.7 (https://betteranime.io). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "betteranime.io"
+  ],
+  "minRequestIntervalMs": 500
+}

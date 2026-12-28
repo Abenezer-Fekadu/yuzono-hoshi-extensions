@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_toonitalia",
+  "name": "Toonitalia",
+  "version": 42,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.toonitalia v16.42 (https://toonitalia.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "toonitalia.xyz"
+  ],
+  "minRequestIntervalMs": 500
+}

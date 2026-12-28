@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_vvvvid",
+  "name": "VVVVID",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.vvvvid v16.3 (https://www.vvvvid.it). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "V",
+  "hosts": [
+    "www.vvvvid.it"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_rezka",
+  "name": "HDRezka",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.rezka v16.3 (https://hdrezka.me). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hdrezka.me"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_shuttletv",
+  "name": "ShuttleTV",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.shuttletv v16.3 (https://shuttletv.pk). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "shuttletv.pk"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

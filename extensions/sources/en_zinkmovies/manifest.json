@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_zinkmovies",
+  "name": "ZinkMovies",
+  "version": 1,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.zinkmovies v16.1 (https://new3.zinkmovies.casa). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "Z",
+  "hosts": [
+    "new3.zinkmovies.casa"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

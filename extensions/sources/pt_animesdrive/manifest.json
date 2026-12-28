@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_animesdrive",
+  "name": "AnimesDrive",
+  "version": 15,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesdrive v16.15 (https://animesdrive.cloud). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "animesdrive.cloud"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_blzone",
+  "name": "BLZone",
+  "version": 17,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.blzone v16.17 (https://blzone.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "B",
+  "hosts": [
+    "blzone.net"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

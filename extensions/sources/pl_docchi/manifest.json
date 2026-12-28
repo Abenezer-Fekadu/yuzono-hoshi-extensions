@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pl_docchi",
+  "name": "Docchi",
+  "version": 27,
+  "apiVersion": 1,
+  "language": "pl",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pl.docchi v16.27 (https://docchi.pl). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "docchi.pl"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

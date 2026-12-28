@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "de_animeloads",
+  "name": "Anime-Loads",
+  "version": 31,
+  "apiVersion": 1,
+  "language": "de",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.animeloads v16.31 (https://www.anime-loads.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "www.anime-loads.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

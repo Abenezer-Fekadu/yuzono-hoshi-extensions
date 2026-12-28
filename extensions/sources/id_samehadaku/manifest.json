@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_samehadaku",
+  "name": "Samehadaku",
+  "version": 12,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.samehadaku v16.12 (https://v2.samehadaku.how). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "v2.samehadaku.how"
+  ],
+  "minRequestIntervalMs": 500
+}

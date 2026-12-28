@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_mkissa",
+  "name": "MKissa",
+  "version": 81,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.mkissa v16.81 (https://mkissa.to/anime). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "mkissa.to"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

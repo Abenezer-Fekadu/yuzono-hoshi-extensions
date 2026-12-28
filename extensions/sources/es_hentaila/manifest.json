@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_hentaila",
+  "name": "Hentaila",
+  "version": 57,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.hentaila v16.57 (https://hentaila.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hentaila.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

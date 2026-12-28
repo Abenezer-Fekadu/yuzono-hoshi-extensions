@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_torrentioanime",
+  "name": "Torrentio Anime (Torrent / Debrid)",
+  "version": 26,
+  "apiVersion": 1,
+  "language": "all",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.torrentioanime v16.26 (https://torrentio.strem.fun) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "T",
+  "hosts": [
+    "torrentio.strem.fun"
+  ],
+  "minRequestIntervalMs": 500
+}

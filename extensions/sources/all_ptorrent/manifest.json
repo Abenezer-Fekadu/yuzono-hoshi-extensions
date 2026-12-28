@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_ptorrent",
+  "name": "PTorrent (Torrent)",
+  "version": 8,
+  "apiVersion": 1,
+  "language": "all",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.ptorrent v16.8 (https://www.ptorrents.com) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "P",
+  "hosts": [
+    "www.ptorrents.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "bn_amaderftp",
+  "name": "Amader FTP",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "bn",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.amaderftp v16.2 (http://amaderftp.net:8096). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "amaderftp.net"
+  ],
+  "minRequestIntervalMs": 500
+}

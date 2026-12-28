@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_jable",
+  "name": "Jable",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "zh",
+    "en",
+    "ja"
+  ],
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.jable v16.5 (https://jable.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "J",
+  "hosts": [
+    "jable.tv"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

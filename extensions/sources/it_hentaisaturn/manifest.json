@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "it_hentaisaturn",
+  "name": "Hentai Saturn",
+  "version": 9,
+  "apiVersion": 1,
+  "language": "it",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.hentaisaturn v16.9 (https://hentaisaturn.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hentaisaturn.tv"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

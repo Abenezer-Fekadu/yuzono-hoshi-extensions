@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ru_jutsu",
+  "name": "Jutsu TV",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "ru",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.jutsu v16.5 (https://jutsu.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "J",
+  "hosts": [
+    "jutsu.tv"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "hi_desidubanime",
+  "name": "DesiDubAnime",
+  "version": 2,
+  "apiVersion": 1,
+  "language": "hi",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.desidubanime v16.2 (https://www.desidubanime.me). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "www.desidubanime.me"
+  ],
+  "minRequestIntervalMs": 500
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ar_animeblkom",
+  "name": "Anime Blkom",
+  "version": 34,
+  "apiVersion": 1,
+  "language": "ar",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.animeblkom v16.34 (https://animeblkom.net). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "animeblkom.net"
+  ],
+  "minRequestIntervalMs": 500
+}

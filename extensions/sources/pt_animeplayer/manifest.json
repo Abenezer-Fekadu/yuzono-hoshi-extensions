@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_animeplayer",
+  "name": "AnimePlayer",
+  "version": 14,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animeplayer v16.14 (https://anreyalp.vip). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "anreyalp.vip"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

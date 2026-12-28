@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "all_rouvideo",
+  "name": "RouVideo",
+  "version": 17,
+  "apiVersion": 1,
+  "language": "all",
+  "languages": [
+    "all",
+    "zh",
+    "en",
+    "vi"
+  ],
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.rouvideo v16.17 (https://rou.video/home). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "rou.video"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "de_serienstream",
+  "name": "Serienstream",
+  "version": 39,
+  "apiVersion": 1,
+  "language": "de",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.serienstream v16.39 (https://serienstream.to). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "serienstream.to"
+  ],
+  "minRequestIntervalMs": 500
+}

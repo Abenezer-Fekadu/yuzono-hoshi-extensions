@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_locopelis",
+  "name": "LocoPelis",
+  "version": 48,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.locopelis v16.48 (https://www.locopelis.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "L",
+  "hosts": [
+    "www.locopelis.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "pt_sushianimes",
+  "name": "SushiAnimes",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "pt-br",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.sushianimes v16.5 (https://sushianimes.com.br). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "S",
+  "hosts": [
+    "sushianimes.com.br"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

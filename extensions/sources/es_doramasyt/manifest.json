@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_doramasyt",
+  "name": "Doramasyt",
+  "version": 47,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.doramasyt v16.47 (https://www.doramasyt.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "D",
+  "hosts": [
+    "www.doramasyt.com"
+  ],
+  "minRequestIntervalMs": 500
+}

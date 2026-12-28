@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_hds",
+  "name": "HDS",
+  "version": 27,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.hds v16.27 (https://on1.hds.quest). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "on1.hds.quest"
+  ],
+  "minRequestIntervalMs": 500
+}

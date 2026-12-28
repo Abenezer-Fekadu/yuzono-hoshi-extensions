@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_rule34video",
+  "name": "Rule34Video",
+  "version": 12,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.rule34video v16.12 (https://rule34video.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "R",
+  "hosts": [
+    "rule34video.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

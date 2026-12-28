@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_wcostream",
+  "name": "WCOStream",
+  "version": 18,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcostream v16.18 (https://www.wcostream.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "W",
+  "hosts": [
+    "www.wcostream.tv"
+  ],
+  "minRequestIntervalMs": 500
+}

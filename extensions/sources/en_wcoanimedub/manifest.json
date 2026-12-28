@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_wcoanimedub",
+  "name": "WcoAnimeDub",
+  "version": 13,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcoanimedub v16.13 (https://www.wcoanimedub.tv). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "W",
+  "hosts": [
+    "www.wcoanimedub.tv"
+  ],
+  "minRequestIntervalMs": 500
+}

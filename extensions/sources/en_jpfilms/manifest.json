@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_jpfilms",
+  "name": "JPFilms",
+  "version": 7,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.jpfilms v16.7 (https://kodasusaka.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "J",
+  "hosts": [
+    "kodasusaka.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

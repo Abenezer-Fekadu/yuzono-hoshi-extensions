@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_pelisplushd",
+  "name": "PelisPlusHD",
+  "version": 102,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.pelisplushd v16.102 (https://pelisplushd.bz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "P",
+  "hosts": [
+    "pelisplushd.bz"
+  ],
+  "minRequestIntervalMs": 500
+}

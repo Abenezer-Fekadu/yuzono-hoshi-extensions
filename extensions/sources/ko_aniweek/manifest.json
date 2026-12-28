@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "ko_aniweek",
+  "name": "Aniweek",
+  "version": 23,
+  "apiVersion": 1,
+  "language": "ko",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ko.aniweek v16.23 (https://a101.aniweek.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "a101.aniweek.com"
+  ],
+  "minRequestIntervalMs": 500
+}

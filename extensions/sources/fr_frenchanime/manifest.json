@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "fr_frenchanime",
+  "name": "French Anime",
+  "version": 40,
+  "apiVersion": 1,
+  "language": "fr",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.frenchanime v16.40 (https://french-anime.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "F",
+  "hosts": [
+    "french-anime.com"
+  ],
+  "minRequestIntervalMs": 500
+}

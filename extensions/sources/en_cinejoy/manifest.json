@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_cinejoy",
+  "name": "Cinejoy",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.cinejoy v16.5 (https://cinejoy.pk). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "C",
+  "hosts": [
+    "cinejoy.pk"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

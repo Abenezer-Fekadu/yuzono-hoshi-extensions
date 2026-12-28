@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_myasiantv",
+  "name": "Myasiantv",
+  "version": 4,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.myasiantv v16.4 (https://myasiantv.com.lv). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "myasiantv.com.lv"
+  ],
+  "minRequestIntervalMs": 500
+}

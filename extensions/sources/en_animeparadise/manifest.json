@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "en_animeparadise",
+  "name": "AnimeParadise",
+  "version": 5,
+  "apiVersion": 1,
+  "language": "en",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animeparadise v16.5 (https://www.animeparadise.moe). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "A",
+  "hosts": [
+    "www.animeparadise.moe"
+  ],
+  "minRequestIntervalMs": 500
+}

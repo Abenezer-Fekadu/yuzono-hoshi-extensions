@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "id_minioppai",
+  "name": "MiniOppai",
+  "version": 23,
+  "apiVersion": 1,
+  "language": "id",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.minioppai v16.23 (https://minioppai.org). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "M",
+  "hosts": [
+    "minioppai.org"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

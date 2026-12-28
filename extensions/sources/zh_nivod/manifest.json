@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "zh_nivod",
+  "name": "Nivod",
+  "version": 3,
+  "apiVersion": 1,
+  "language": "zh",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.nivod v16.3 (https://www.nivod.cc). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "N",
+  "hosts": [
+    "www.nivod.cc"
+  ],
+  "minRequestIntervalMs": 500
+}

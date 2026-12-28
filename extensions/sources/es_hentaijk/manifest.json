@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/manifest.schema.json",
+  "id": "es_hentaijk",
+  "name": "Hentaijk",
+  "version": 28,
+  "apiVersion": 1,
+  "language": "es",
+  "types": [
+    "anime"
+  ],
+  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.hentaijk v16.28 (https://hentaijk.com). Original APK is Kotlin; JS scraper not yet implemented.",
+  "author": "Yuzono (converted stub)",
+  "icon": "H",
+  "hosts": [
+    "hentaijk.com"
+  ],
+  "minRequestIntervalMs": 500,
+  "adult": true
+}

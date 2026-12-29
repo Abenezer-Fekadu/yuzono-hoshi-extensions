@@ -8,11 +8,13 @@
   "types": [
     "anime"
   ],
-  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animesuge v16.15 (https://animesuge.cz). Original APK is Kotlin; JS scraper not yet implemented.",
+  "description": "Anime from AnimeSuge (https://animesuge.cz). Converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animesuge v15 with a working Hoshi JS implementation, including the MegaPlay stream extractor.",
   "author": "Abenezer Fekadu",
   "icon": "A",
   "hosts": [
-    "animesuge.cz"
+    "animesuge.cz",
+    "cdn.anipixcdn.co",
+    "megaplay.buzz"
   ],
   "minRequestIntervalMs": 500,
   "adult": true

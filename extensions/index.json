@@ -2297,16 +2297,22 @@
         "types": [
           "anime"
         ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kickassanime v16.67 (https://kaa.al). Original APK is Kotlin; JS scraper not yet implemented.",
+        "description": "Anime from KickAssAnime (https://kaa.al). Converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kickassanime v16.67 with a working Hoshi JS implementation.",
         "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
-          "kaa.al"
+          "kaa.al",
+          "kaa.lt",
+          "kaa.to",
+          "hls.krussdomi.com",
+          "krussdomi.com",
+          "bl.krussdomi.com",
+          "subst.krussdomi.com"
         ],
         "minRequestIntervalMs": 500
       },
       "script": "built/en_kickassanime.js",
-      "sha256": "dd177f66c66bbcc95c4d74598222ba530183872a2edee880c856d04241ff295e"
+      "sha256": "4f57610742568a98d8c49ff5a7089c83b5061a927580c2f2608dab062656f021"
     },
     {
       "manifest": {

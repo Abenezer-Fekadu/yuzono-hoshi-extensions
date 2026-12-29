@@ -12,7 +12,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.animeonsen v16.12 (https://www.animeonsen.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.animeonsen.xyz"
@@ -33,7 +33,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.animexin v16.37 (https://animexin.dev). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animexin.dev"
@@ -103,7 +103,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.anipm v16.13 (https://anipm.pk). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anipm.pk"
@@ -125,7 +125,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.anizone v16.17 (https://anizone.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anizone.to"
@@ -146,7 +146,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.castletv v16.3 (https://api.hlowb.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "api.hlowb.com"
@@ -168,7 +168,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.chineseanime v16.43 (https://chineseanime.in). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "chineseanime.in"
@@ -177,27 +177,6 @@
       },
       "script": "built/all_chineseanime.js",
       "sha256": "3b8938d772dc10ea7f8e15edc3e2029225538491c786abaa2a151d49434d3a32"
-    },
-    {
-      "manifest": {
-        "id": "all_debridindex",
-        "name": "Debrid Index",
-        "version": 3,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.debridindex v16.3 (https://torrentio.strem.fun). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "D",
-        "hosts": [
-          "torrentio.strem.fun"
-        ],
-        "minRequestIntervalMs": 500
-      },
-      "script": "built/all_debridindex.js",
-      "sha256": "f3c52a6041fb4d60ca5c960c6fb074732ec82f0704ab2bcf7b8b8abc1be91e71"
     },
     {
       "manifest": {
@@ -210,7 +189,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.fourkhdhub v16.3 (https://4khdhub.one). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "4",
         "hosts": [
           "4khdhub.one"
@@ -219,68 +198,6 @@
       },
       "script": "built/all_fourkhdhub.js",
       "sha256": "08bb738dec71189a4502b94ebacb2abbd66eb568802e6329813d6176f14fdd4e"
-    },
-    {
-      "manifest": {
-        "id": "all_googledrive",
-        "name": "Google Drive",
-        "version": 20,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.googledrive v16.20 (https://drive.google.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "G",
-        "hosts": [
-          "drive.google.com"
-        ],
-        "minRequestIntervalMs": 500
-      },
-      "script": "built/all_googledrive.js",
-      "sha256": "9af3be54f41dcbeb7082b3cd57cea48b4904ba1cae397b6509611106b20057a9"
-    },
-    {
-      "manifest": {
-        "id": "all_googledriveindex",
-        "name": "GoogleDriveIndex",
-        "version": 10,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.googledriveindex v16.10. Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "G",
-        "hosts": [],
-        "minRequestIntervalMs": 500
-      },
-      "script": "built/all_googledriveindex.js",
-      "sha256": "f4420f6fca46fc5e335b82aa73d0f1c6f592989bae274b1314cfe2ef4e82dc52"
-    },
-    {
-      "manifest": {
-        "id": "all_hentaitorrent",
-        "name": "Hentai Torrent (Torrent)",
-        "version": 8,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.hentaitorrent v16.8 (https://www.hentaitorrents.com) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "H",
-        "hosts": [
-          "www.hentaitorrents.com"
-        ],
-        "minRequestIntervalMs": 500,
-        "adult": true
-      },
-      "script": "built/all_hentaitorrent.js",
-      "sha256": "0b9aefe4a8c1552ea6634bb20dcb936809df41135332098b83dbb80825ab3417"
     },
     {
       "manifest": {
@@ -298,7 +215,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.jable v16.5 (https://jable.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "J",
         "hosts": [
           "jable.tv"
@@ -320,7 +237,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.javgg v16.31 (https://javgg.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "J",
         "hosts": [
           "javgg.net"
@@ -342,7 +259,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.javguru v16.55 (https://jav.guru). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "J",
         "hosts": [
           "jav.guru"
@@ -355,25 +272,6 @@
     },
     {
       "manifest": {
-        "id": "all_jellyfin",
-        "name": "Jellyfin",
-        "version": 35,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.jellyfin v16.35. Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "J",
-        "hosts": [],
-        "minRequestIntervalMs": 500
-      },
-      "script": "built/all_jellyfin.js",
-      "sha256": "1873aea53b682fce70e176715ecb2b2d56a151b4efdac05f373830d5fa2531f3"
-    },
-    {
-      "manifest": {
         "id": "all_kartoons",
         "name": "Kartoons",
         "version": 4,
@@ -383,7 +281,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.kartoons v16.4 (https://kartoons.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
           "kartoons.to"
@@ -404,7 +302,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.lmanime v16.36 (https://lmanime.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "L",
         "hosts": [
           "lmanime.com"
@@ -425,7 +323,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.missav v16.35 (https://missav.live). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "missav.live"
@@ -447,7 +345,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.movy v16.6 (https://www.movy.sx). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "www.movy.sx"
@@ -503,7 +401,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.myreadingmanga v16.5 (https://myreadingmanga.info). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "myreadingmanga.info"
@@ -525,7 +423,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.netmirror v16.3 (https://net89.cc/mobile). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "N",
         "hosts": [
           "net89.cc"
@@ -546,7 +444,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.netmovie v16.2 (https://pc.netmovie.site). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "N",
         "hosts": [
           "pc.netmovie.site"
@@ -567,7 +465,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.newgrounds v16.4 (https://www.newgrounds.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "N",
         "hosts": [
           "www.newgrounds.com"
@@ -577,51 +475,6 @@
       },
       "script": "built/all_newgrounds.js",
       "sha256": "c55cd70eebeffeba0b3b72de5cad5e81498151dca2a468e69a2b0c45c5e09a20"
-    },
-    {
-      "manifest": {
-        "id": "all_nyaatorrent",
-        "name": "Nyaa (Torrent)",
-        "version": 9,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.nyaatorrent v16.9 (https://nyaa.si) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "N",
-        "hosts": [
-          "nyaa.si",
-          "sukebei.nyaa.si"
-        ],
-        "minRequestIntervalMs": 500,
-        "adult": true
-      },
-      "script": "built/all_nyaatorrent.js",
-      "sha256": "fbd512e79394ff7f6602a41106d554e8a0657b7e9c65d0775930fd4e1783c224"
-    },
-    {
-      "manifest": {
-        "id": "all_ptorrent",
-        "name": "PTorrent (Torrent)",
-        "version": 8,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.ptorrent v16.8 (https://www.ptorrents.com) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "P",
-        "hosts": [
-          "www.ptorrents.com"
-        ],
-        "minRequestIntervalMs": 500,
-        "adult": true
-      },
-      "script": "built/all_ptorrent.js",
-      "sha256": "1a5927045d7092f21ad73e3513eb0116a8de6d60222e787d9ef73bc8017b4fa9"
     },
     {
       "manifest": {
@@ -640,7 +493,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.rouvideo v16.17 (https://rou.video/home). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "R",
         "hosts": [
           "rou.video"
@@ -666,7 +519,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.streamingcommunity v16.27 (https://streamingunity.day). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "streamingunity.day"
@@ -675,48 +528,6 @@
       },
       "script": "built/all_streamingcommunity.js",
       "sha256": "17cea1201d52f73bcdec44942dd3ab2b0c2d937bb5dd988428081016b824f988"
-    },
-    {
-      "manifest": {
-        "id": "all_stremio",
-        "name": "Stremio",
-        "version": 15,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.stremio v16.15 (https://app.strem.io/shell-v4.4) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "S",
-        "hosts": [
-          "app.strem.io"
-        ],
-        "minRequestIntervalMs": 500
-      },
-      "script": "built/all_stremio.js",
-      "sha256": "64b3384d3983087135c1f44c17ab729e1f3a2ae783df92cd210ed0023c82e205"
-    },
-    {
-      "manifest": {
-        "id": "all_subsplease",
-        "name": "Subsplease",
-        "version": 9,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.subsplease v16.9 (https://subsplease.org) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "S",
-        "hosts": [
-          "subsplease.org"
-        ],
-        "minRequestIntervalMs": 500
-      },
-      "script": "built/all_subsplease.js",
-      "sha256": "2f911df0c7c234282d34d9c0a07e736edd94b7f39fd8b93045c60b3cd56c7400"
     },
     {
       "manifest": {
@@ -734,7 +545,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.supjav v16.36 (https://supjav.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "supjav.com"
@@ -747,69 +558,6 @@
     },
     {
       "manifest": {
-        "id": "all_torbox",
-        "name": "Torbox",
-        "version": 3,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.torbox v16.3 (https://api.torbox.app). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "T",
-        "hosts": [
-          "api.torbox.app"
-        ],
-        "minRequestIntervalMs": 500
-      },
-      "script": "built/all_torbox.js",
-      "sha256": "006029787645f59135f935f70e181950f9319b36c79a620ff4294862998d32d4"
-    },
-    {
-      "manifest": {
-        "id": "all_torrentio",
-        "name": "Torrentio (Torrent / Debrid)",
-        "version": 14,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.torrentio v16.14 (https://torrentio.strem.fun) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "T",
-        "hosts": [
-          "torrentio.strem.fun"
-        ],
-        "minRequestIntervalMs": 500
-      },
-      "script": "built/all_torrentio.js",
-      "sha256": "d751f36ea0141e4bf42f37f41545206d54cdc8df70d249a58353d1f6c3ba81e5"
-    },
-    {
-      "manifest": {
-        "id": "all_torrentioanime",
-        "name": "Torrentio Anime (Torrent / Debrid)",
-        "version": 26,
-        "apiVersion": 1,
-        "language": "all",
-        "types": [
-          "anime"
-        ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.torrentioanime v16.26 (https://torrentio.strem.fun) (torrent-based source in Aniyomi). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
-        "icon": "T",
-        "hosts": [
-          "torrentio.strem.fun"
-        ],
-        "minRequestIntervalMs": 500
-      },
-      "script": "built/all_torrentioanime.js",
-      "sha256": "75f9472279862d40d8fcfc8714433b63f66f1e230f7aa33fd9abf3f14714e8af"
-    },
-    {
-      "manifest": {
         "id": "all_xnxx",
         "name": "Xnxx",
         "version": 6,
@@ -819,7 +567,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.xnxx v16.6 (https://www.xnxx.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "X",
         "hosts": [
           "www.xnxx.com"
@@ -841,7 +589,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.xvideos v16.6 (https://www.xvideos.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "X",
         "hosts": [
           "www.xvideos.com"
@@ -863,7 +611,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.all.yfantasy v16.5 (https://yfantasy.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "Y",
         "hosts": [
           "yfantasy.me"
@@ -885,7 +633,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.anime4up v16.88 (https://animee4up.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animee4up.com"
@@ -906,7 +654,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.animeblkom v16.34 (https://animeblkom.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animeblkom.net"
@@ -927,7 +675,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.animelek v16.45 (https://animelek.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animelek.me"
@@ -948,7 +696,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.animerco v16.69 (https://jet.animerco.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "jet.animerco.org"
@@ -969,7 +717,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.arabanime v16.4 (https://www.arabanime.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.arabanime.net"
@@ -990,7 +738,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.arabseed v16.37 (https://m.myseed.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "m.myseed.tv"
@@ -1011,7 +759,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.asia2tv v16.42 (https://ww1.asia2tv.pw). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "ww1.asia2tv.pw"
@@ -1032,7 +780,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.cimaleek v16.15 (https://m.cimaleek.pw). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "m.cimaleek.pw"
@@ -1053,7 +801,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.egydead v16.39 (https://tv10.egydead.live). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "E",
         "hosts": [
           "tv10.egydead.live"
@@ -1074,7 +822,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.faselhd v16.32 (https://www.faselhd.cc). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "www.faselhd.cc"
@@ -1095,7 +843,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.okanime v16.32 (https://www.okanime.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "O",
         "hosts": [
           "www.okanime.xyz"
@@ -1116,7 +864,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.tuktukcinema v16.18 (https://tuktukcinema.top). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "T",
         "hosts": [
           "tuktukcinema.top"
@@ -1137,7 +885,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ar.witanime v16.72 (https://witanime.site). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "witanime.site"
@@ -1158,7 +906,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bg.filmifen v16.7 (https://filmifen.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "filmifen.com"
@@ -1179,7 +927,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.agnisys v16.2 (http://182.252.81.180:8096). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "182.252.81.180"
@@ -1201,7 +949,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.amaderftp v16.2 (http://amaderftp.net:8096). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "amaderftp.net"
@@ -1222,7 +970,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.fanush v16.2 (http://103.132.95.221:8096). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "103.132.95.221"
@@ -1243,7 +991,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.fmftp v16.1 (https://fmftp.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "fmftp.net"
@@ -1264,7 +1012,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.fojik v16.2 (https://fojik.site). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "fojik.site"
@@ -1285,7 +1033,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.jellyfinbijoy v16.2 (http://10.20.30.50). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "B",
         "hosts": [
           "10.20.30.50"
@@ -1306,7 +1054,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.bn.roarzone v16.2 (https://play.roarzone.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "R",
         "hosts": [
           "play.roarzone.net"
@@ -1327,7 +1075,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.animebase v16.52 (https://anime-base.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anime-base.net"
@@ -1349,7 +1097,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.animeloads v16.31 (https://www.anime-loads.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.anime-loads.org"
@@ -1371,7 +1119,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.animestream v16.4 (https://anime-stream.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anime-stream.to"
@@ -1392,7 +1140,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.animetoast v16.42 (https://www.animetoast.cc). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.animetoast.cc"
@@ -1413,7 +1161,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.aniworld v16.44 (https://aniworld.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "aniworld.to"
@@ -1434,7 +1182,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.filmpalast v16.32 (https://filmpalast.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "filmpalast.to"
@@ -1455,7 +1203,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.kinoking v16.41 (https://kinoking.cc). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
           "kinoking.cc"
@@ -1476,7 +1224,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.kool v16.32 (https://www.kool.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
           "www.kool.to"
@@ -1497,7 +1245,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.moflixstream v16.36 (https://moflix-stream.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "moflix-stream.xyz"
@@ -1518,7 +1266,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.movie4k v16.23 (https://movie4k.stream). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "movie4k.stream"
@@ -1539,7 +1287,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.de.serienstream v16.39 (https://serienstream.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "serienstream.to"
@@ -1560,7 +1308,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anichan v16.1 (https://anichan.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anichan.to"
@@ -1581,7 +1329,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anichi v16.16 (https://anichi.cz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anichi.cz"
@@ -1603,7 +1351,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anidb v16.15 (https://anilab2.amdapi.click). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anilab2.amdapi.click"
@@ -1625,7 +1373,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anigato v16.3 (https://anigato.lol). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anigato.lol"
@@ -1646,7 +1394,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anihq v16.7 (https://anihq.cc). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anihq.cc"
@@ -1668,7 +1416,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anikage v16.11 (https://anikage.cc). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anikage.cc"
@@ -1690,7 +1438,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anikoto v16.16 (https://anikototv.bz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anikototv.bz"
@@ -1712,7 +1460,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anilist v16.17 (https://anilist.co). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anilist.co"
@@ -1733,7 +1481,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animegg v16.3 (https://www.animegg.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.animegg.org"
@@ -1754,7 +1502,7 @@
           "anime"
         ],
         "description": "Anime from AnimeHeaven (https://animeheaven.me). Converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animeheaven v16.2 with a working Hoshi JS implementation.",
-        "author": "Abenezer Fekadu / Yuzono",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animeheaven.me",
@@ -1776,7 +1524,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animekhor v16.39 (https://animekhor.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animekhor.org"
@@ -1797,7 +1545,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animenosub v16.37 (https://animenosub.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animenosub.to"
@@ -1819,7 +1567,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animepahe v16.61 (https://animepahe.pw). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animepahe.pw"
@@ -1841,7 +1589,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animeparadise v16.5 (https://www.animeparadise.moe). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.animeparadise.moe"
@@ -1862,7 +1610,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animesalt v16.3 (https://animesalt.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animesalt.me"
@@ -1883,7 +1631,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animesogo v16.15 (https://animesogo.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animesogo.to"
@@ -1905,7 +1653,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animesuge v16.15 (https://animesuge.cz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animesuge.cz"
@@ -1927,7 +1675,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animetake v16.25 (https://animetake.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animetake.tv"
@@ -1948,7 +1696,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animetoki v16.4 (https://animetoki.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animetoki.com"
@@ -1970,7 +1718,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animex v16.2 (https://animex.one). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animex.one"
@@ -1991,7 +1739,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animostream v16.3 (https://www.animostream.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.animostream.xyz"
@@ -2012,7 +1760,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animotvslash v16.12 (https://animotvslash.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animotvslash.org"
@@ -2033,7 +1781,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.anisnatch v16.1 (https://anisnatch.cz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anisnatch.cz"
@@ -2055,7 +1803,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.aniwave v16.18 (https://animewave.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animewave.to"
@@ -2077,7 +1825,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.asiaflix v16.40 (https://asiaflix.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "asiaflix.net"
@@ -2098,7 +1846,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.av1encodes v16.7 (https://animealpha.cc). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animealpha.cc"
@@ -2119,7 +1867,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.bingr v16.1 (https://bingr.ac). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "B",
         "hosts": [
           "bingr.ac"
@@ -2141,7 +1889,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.blzone v16.17 (https://blzone.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "B",
         "hosts": [
           "blzone.net"
@@ -2163,7 +1911,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.chikianimation v16.3 (https://chikianimation.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "chikianimation.com"
@@ -2184,7 +1932,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.cinejoy v16.5 (https://cinejoy.pk). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "cinejoy.pk"
@@ -2206,7 +1954,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.cinemacity v16.1 (https://cinemacity.cc). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "cinemacity.cc"
@@ -2227,7 +1975,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.donghuastream v16.36 (https://donghuastream.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "D",
         "hosts": [
           "donghuastream.org"
@@ -2248,7 +1996,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.dramanice v16.3 (https://dramanice.cl). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "D",
         "hosts": [
           "dramanice.cl"
@@ -2269,7 +2017,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.ext1mindrama v16.2 (https://1mindrama.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "1",
         "hosts": [
           "1mindrama.net"
@@ -2290,7 +2038,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.fboxtv v16.2 (https://fboxtv.bz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "fboxtv.bz"
@@ -2311,7 +2059,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.flixhub v16.1 (https://flixhub.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "flixhub.net"
@@ -2332,7 +2080,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.fullraces v16.2 (https://fullraces.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "fullraces.com"
@@ -2353,7 +2101,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.gotaku v16.14 (https://gotaku.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "G",
         "hosts": [
           "gotaku.to"
@@ -2375,7 +2123,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hahomoe v16.13 (https://haho.moe). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "haho.moe"
@@ -2397,7 +2145,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hanime v16.28 (https://hanime.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hanime.tv"
@@ -2419,7 +2167,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hentaihaven v16.12 (https://hentaihaven.xxx). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hentaihaven.xxx"
@@ -2441,7 +2189,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hentaimama v16.11 (https://hentaimama.io). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hentaimama.io"
@@ -2463,7 +2211,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hexawatch v16.12 (https://hexa.su). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hexa.su"
@@ -2485,7 +2233,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.hstream v16.15 (https://hstream.moe). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hstream.moe"
@@ -2507,7 +2255,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.jpfilms v16.7 (https://kodasusaka.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "J",
         "hosts": [
           "kodasusaka.com"
@@ -2529,7 +2277,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kayoanime v16.17 (https://kayoanime.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
           "kayoanime.com"
@@ -2550,7 +2298,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kickassanime v16.67 (https://kaa.al). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
           "kaa.al"
@@ -2571,7 +2319,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kimoitv v16.3 (https://kimoitv.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
           "kimoitv.com"
@@ -2592,7 +2340,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kisskh v16.14 (https://kisskh.ovh). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
           "kisskh.ovh"
@@ -2614,7 +2362,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.kotokai v16.16 (https://animekaitv.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animekaitv.to"
@@ -2636,7 +2384,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.luciferdonghua v16.32 (https://luciferdonghua.in). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "L",
         "hosts": [
           "luciferdonghua.in"
@@ -2657,7 +2405,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.lunar v16.2 (https://lunarx.cz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "L",
         "hosts": [
           "lunarx.cz"
@@ -2678,7 +2426,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.mapple v16.10 (https://mapple.fun). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "mapple.fun"
@@ -2700,7 +2448,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.mkissa v16.81 (https://mkissa.to/anime). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "mkissa.to"
@@ -2722,7 +2470,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.moviesmod v16.7 (https://moviesmod.free). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "moviesmod.free"
@@ -2743,7 +2491,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.moviewala v16.1 (https://moviewala.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "moviewala.tv"
@@ -2765,7 +2513,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.myasiantv v16.4 (https://myasiantv.com.lv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "myasiantv.com.lv"
@@ -2786,7 +2534,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.myrunningman v16.17 (https://www.myrunningman.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "www.myrunningman.com"
@@ -2807,7 +2555,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.nepu v16.2 (https://nepu.io). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "N",
         "hosts": [
           "nepu.io"
@@ -2828,7 +2576,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.onetouchtv v16.1 (https://onetouchtv.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "O",
         "hosts": [
           "onetouchtv.xyz"
@@ -2850,7 +2598,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.oppaistream v16.8 (https://oppai.stream). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "O",
         "hosts": [
           "oppai.stream"
@@ -2872,7 +2620,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.pinoymoviepedia v16.15 (https://pinoymoviepedia.ru). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "P",
         "hosts": [
           "pinoymoviepedia.ru"
@@ -2894,7 +2642,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.pornhub v16.1 (https://www.pornhub.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "P",
         "hosts": [
           "www.pornhub.com"
@@ -2916,7 +2664,7 @@
           "anime"
         ],
         "description": "Anime catalogue from Re:ANIME (https://reanime.cz). Converted from Yuzono eu.kanade.tachiyomi.animeextension.en.reanime v16.24 with the Hoshi JS implementation from hoshi-extensions. Browse, search and find episodes; streaming is blocked by the site's encryption.",
-        "author": "Abenezer Fekadu / Yuzono",
+        "author": "Abenezer Fekadu",
         "icon": "R",
         "hosts": [
           "reanime.cz",
@@ -2941,7 +2689,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.rule34video v16.12 (https://rule34video.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "R",
         "hosts": [
           "rule34video.com"
@@ -2963,7 +2711,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.senshi v16.7 (https://senshi.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "senshi.to"
@@ -2985,7 +2733,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.shuttletv v16.3 (https://shuttletv.pk). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "shuttletv.pk"
@@ -3007,7 +2755,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.uhdmovies v16.22 (https://uhdmovies.ceo). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "U",
         "hosts": [
           "uhdmovies.ceo"
@@ -3028,7 +2776,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.uniquestream v16.12 (https://anime.uniquestream.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "U",
         "hosts": [
           "anime.uniquestream.net"
@@ -3049,7 +2797,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.vegamovies v16.1 (https://vegamovies31.co.in). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "V",
         "hosts": [
           "vegamovies31.co.in"
@@ -3070,7 +2818,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.vidbox v16.1 (https://vidbox.ac). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "V",
         "hosts": [
           "vidbox.ac"
@@ -3091,7 +2839,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.watchanimez v16.1 (https://watchanimez.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "watchanimez.me"
@@ -3113,7 +2861,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.watchroo v16.2 (https://watchroo.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "watchroo.com"
@@ -3134,7 +2882,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcoanimedub v16.13 (https://www.wcoanimedub.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "www.wcoanimedub.tv"
@@ -3155,7 +2903,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcoanimesub v16.13 (https://www.wcoanimesub.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "www.wcoanimesub.tv"
@@ -3176,7 +2924,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcoforever v16.13 (https://www.wcoforever.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "www.wcoforever.net"
@@ -3197,7 +2945,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcofun v16.27 (https://www.wcoflix.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "www.wcoflix.tv"
@@ -3218,7 +2966,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcostream v16.18 (https://www.wcostream.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "www.wcostream.tv"
@@ -3239,7 +2987,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.wcotv v16.13 (https://www.wco.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "www.wco.tv"
@@ -3260,7 +3008,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.xanime v16.8 (https://xanime.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "X",
         "hosts": [
           "xanime.me"
@@ -3282,7 +3030,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.zinkmovies v16.1 (https://new3.zinkmovies.casa). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "Z",
         "hosts": [
           "new3.zinkmovies.casa"
@@ -3304,7 +3052,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.animeav1 v16.14 (https://animeav1.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animeav1.com"
@@ -3325,7 +3073,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.animejl v16.31 (https://www.anime-jl.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.anime-jl.net"
@@ -3347,7 +3095,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.animelatinohd v16.61 (https://www.animelatinohd.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.animelatinohd.com"
@@ -3368,7 +3116,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.animenix v16.32 (https://animenix.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animenix.com"
@@ -3389,7 +3137,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.asialiveaction v16.59 (https://asialiveaction.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "asialiveaction.com"
@@ -3410,7 +3158,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.azanimex v16.7 (https://www.az-animex.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.az-animex.com"
@@ -3431,7 +3179,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.beatzanime v16.6 (https://www.beatz-anime.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "B",
         "hosts": [
           "www.beatz-anime.net"
@@ -3452,7 +3200,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.cine24h v16.31 (https://cine24h.online). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "cine24h.online"
@@ -3473,7 +3221,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.cinecalidad v16.49 (https://www.cinecalidad.am). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "www.cinecalidad.am"
@@ -3494,7 +3242,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.cineplus123 v16.28 (https://cineplus123.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "cineplus123.org"
@@ -3515,7 +3263,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.cuevana v16.74 (https://wv3.cuevana3.eu). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "wv3.cuevana3.eu"
@@ -3536,7 +3284,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.detodopeliculas v16.31 (https://detodopeliculas.nu). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "D",
         "hosts": [
           "detodopeliculas.nu"
@@ -3557,7 +3305,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.doramasflix v16.63 (https://doramasflix.in). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "D",
         "hosts": [
           "doramasflix.in"
@@ -3578,7 +3326,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.doramasyt v16.47 (https://www.doramasyt.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "D",
         "hosts": [
           "www.doramasyt.com"
@@ -3599,7 +3347,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.ennovelas v16.32 (https://l.ennovelas-tv.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "E",
         "hosts": [
           "l.ennovelas-tv.com"
@@ -3620,7 +3368,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.flixlatam v16.38 (https://flixlatam.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "flixlatam.com"
@@ -3641,7 +3389,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.gnula v16.60 (https://gnula.life). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "G",
         "hosts": [
           "gnula.life"
@@ -3662,7 +3410,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.hackstore v16.51 (https://hackstore.is). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hackstore.is"
@@ -3683,7 +3431,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.hentaijk v16.28 (https://hentaijk.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hentaijk.com"
@@ -3705,7 +3453,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.hentaila v16.57 (https://hentaila.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hentaila.com"
@@ -3727,7 +3475,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.hentaitk v16.36 (https://hentaitk.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hentaitk.net"
@@ -3749,7 +3497,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.jkanime v16.63 (https://jkanime.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "J",
         "hosts": [
           "jkanime.net"
@@ -3770,7 +3518,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.katanime v16.31 (https://katanime.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
           "katanime.net"
@@ -3791,7 +3539,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.lacartoons v16.35 (https://www.lacartoons.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "L",
         "hosts": [
           "www.lacartoons.com"
@@ -3812,7 +3560,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.lamovie v16.38 (https://lamovie.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "L",
         "hosts": [
           "lamovie.org"
@@ -3833,7 +3581,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.latanime v16.52 (https://latanime.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "L",
         "hosts": [
           "latanime.org"
@@ -3855,7 +3603,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.legionanime v16.58 (https://legionanime.club/api). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "L",
         "hosts": [
           "legionanime.club"
@@ -3876,7 +3624,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.locopelis v16.48 (https://www.locopelis.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "L",
         "hosts": [
           "www.locopelis.com"
@@ -3898,7 +3646,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.metroseries v16.40 (https://www3.seriesmetro.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "www3.seriesmetro.net"
@@ -3919,7 +3667,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.mhdflix v16.35 (https://ww2.mhdflix.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "ww2.mhdflix.com"
@@ -3941,7 +3689,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.monoschinos v16.64 (https://monoschinos.st). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "monoschinos.st"
@@ -3962,7 +3710,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.mundodonghua v16.56 (https://www.mundodonghua.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "www.mundodonghua.com"
@@ -3983,7 +3731,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.pandrama v16.16 (https://pandrama.eu). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "P",
         "hosts": [
           "pandrama.eu"
@@ -4004,7 +3752,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.pelisforte v16.62 (https://www2.pelisforte.se). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "P",
         "hosts": [
           "www2.pelisforte.se"
@@ -4025,7 +3773,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.pelisplushd v16.102 (https://pelisplushd.bz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "P",
         "hosts": [
           "pelisplushd.bz"
@@ -4046,7 +3794,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.pelisplusph v16.103 (https://pelisplushd.la). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "P",
         "hosts": [
           "pelisplushd.la"
@@ -4067,7 +3815,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.samatodenvideos v16.5 (https://samatoden.blogspot.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "samatoden.blogspot.com"
@@ -4089,7 +3837,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.serieskao v16.34 (https://serieskao.top). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "serieskao.top"
@@ -4110,7 +3858,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.sololatino v16.37 (https://sololatino.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "sololatino.net"
@@ -4131,7 +3879,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.tioanimeh v16.43 (https://tioanime.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "T",
         "hosts": [
           "tioanime.com",
@@ -4154,7 +3902,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.veohentai v16.3 (https://veohentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "V",
         "hosts": [
           "veohentai.com"
@@ -4176,7 +3924,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.veranime v16.14 (https://verani.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "V",
         "hosts": [
           "verani.me"
@@ -4197,7 +3945,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.veranimes v16.32 (https://wwv.veranimes.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "V",
         "hosts": [
           "wwv.veranimes.net"
@@ -4218,7 +3966,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.verpelistop v16.22 (https://www1.verpelis.top). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "V",
         "hosts": [
           "www1.verpelis.top"
@@ -4239,7 +3987,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.es.zonaleros v16.28 (https://www.zona-leros.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "Z",
         "hosts": [
           "www.zona-leros.com"
@@ -4260,7 +4008,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.animesama v16.39 (https://anime-sama.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anime-sama.to"
@@ -4281,7 +4029,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.franime v16.36 (https://franime.fr). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "franime.fr"
@@ -4303,7 +4051,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.frenchanime v16.40 (https://french-anime.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "french-anime.com"
@@ -4324,7 +4072,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.hds v16.27 (https://on1.hds.quest). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "on1.hds.quest"
@@ -4345,7 +4093,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.jetanime v16.27 (https://ssl.jetanimes.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "J",
         "hosts": [
           "ssl.jetanimes.com"
@@ -4366,7 +4114,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.otakufr v16.48 (https://otakufr.cc). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "O",
         "hosts": [
           "otakufr.cc"
@@ -4387,7 +4135,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.voiranime v16.11 (https://voiranime.cx). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "V",
         "hosts": [
           "voiranime.cx"
@@ -4409,7 +4157,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.vostfree v16.48 (https://ipv4.vostfree.ws). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "V",
         "hosts": [
           "ipv4.vostfree.ws"
@@ -4430,7 +4178,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.fr.wiflix v16.37 (https://flemmix.run). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "flemmix.run"
@@ -4451,7 +4199,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.animesaltcx v16.3 (https://animesalt.cx). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animesalt.cx"
@@ -4472,7 +4220,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.desidubanime v16.2 (https://www.desidubanime.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "D",
         "hosts": [
           "www.desidubanime.me"
@@ -4493,7 +4241,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.subdubanime v16.2 (https://www.subdubanime.site). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "www.subdubanime.site"
@@ -4514,7 +4262,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.tooniboy v16.3 (https://tooniboy.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "T",
         "hosts": [
           "tooniboy.xyz"
@@ -4535,7 +4283,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.watchanimeworld v16.12 (https://watchanimeworld.ro). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "W",
         "hosts": [
           "watchanimeworld.ro"
@@ -4556,7 +4304,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.hi.yomovies v16.40 (https://yomovies.academy). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "Y",
         "hosts": [
           "yomovies.academy"
@@ -4578,7 +4326,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.animeindo v16.38 (https://animeindo.skin). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animeindo.skin"
@@ -4599,7 +4347,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.kuramanime v16.29 (https://v20.kuramanime.ing). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
           "v20.kuramanime.ing"
@@ -4620,7 +4368,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.kuronime v16.17 (https://kuronime.sbs). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "K",
         "hosts": [
           "kuronime.sbs"
@@ -4641,7 +4389,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.minioppai v16.23 (https://minioppai.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "minioppai.org"
@@ -4663,7 +4411,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.nimegami v16.9 (https://nimegami.id). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "N",
         "hosts": [
           "nimegami.id"
@@ -4684,7 +4432,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.oploverz v16.33 (https://aku.oploverz.diy). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "O",
         "hosts": [
           "aku.oploverz.diy"
@@ -4705,7 +4453,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.otakudesu v16.49 (https://otakudesu.blog). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "O",
         "hosts": [
           "otakudesu.blog"
@@ -4726,7 +4474,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.id.samehadaku v16.12 (https://v2.samehadaku.how). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "v2.samehadaku.how"
@@ -4747,7 +4495,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.animesaturn v16.19 (https://www.animesaturn.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.animesaturn.net"
@@ -4768,7 +4516,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.animeunity v16.11 (https://animeunity.cx). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animeunity.cx"
@@ -4789,7 +4537,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.animeworld v16.66 (https://www.animeworld.ac). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.animeworld.ac"
@@ -4810,7 +4558,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.aniplay v16.25 (https://aniplay.co). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "aniplay.co"
@@ -4831,7 +4579,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.hentaisaturn v16.9 (https://hentaisaturn.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hentaisaturn.tv"
@@ -4853,7 +4601,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.toonitalia v16.42 (https://toonitalia.xyz). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "T",
         "hosts": [
           "toonitalia.xyz"
@@ -4874,7 +4622,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.it.vvvvid v16.3 (https://www.vvvvid.it). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "V",
         "hosts": [
           "www.vvvvid.it"
@@ -4895,7 +4643,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ko.aniweek v16.23 (https://a101.aniweek.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "a101.aniweek.com"
@@ -4916,7 +4664,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pl.docchi v16.27 (https://docchi.pl). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "D",
         "hosts": [
           "docchi.pl"
@@ -4938,7 +4686,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pl.ogladajanime v16.8 (https://ogladajanime.pl). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "O",
         "hosts": [
           "ogladajanime.pl"
@@ -4960,7 +4708,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animefire v16.12 (https://animefire.one). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animefire.one"
@@ -4981,7 +4729,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animeito v16.21 (https://animesonline.io). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animesonline.io"
@@ -5002,7 +4750,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animeplayer v16.14 (https://anreyalp.vip). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anreyalp.vip"
@@ -5024,7 +4772,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animeq v16.13 (https://animeq.cloud). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animeq.cloud"
@@ -5046,7 +4794,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesdigital v16.12 (https://animesdigital.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animesdigital.org"
@@ -5067,7 +4815,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesdrive v16.15 (https://animesdrive.cloud). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animesdrive.cloud"
@@ -5089,7 +4837,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesfhd v16.2 (https://animesfhd.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animesfhd.net"
@@ -5110,7 +4858,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesonlinecc v16.11 (https://animesonlinecc.to). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animesonlinecc.to"
@@ -5132,7 +4880,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.animesonlinecloud v16.14 (https://animesonline.cloud). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animesonline.cloud"
@@ -5154,7 +4902,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.anitube v16.34 (https://www.anitube.vip). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.anitube.vip"
@@ -5176,7 +4924,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.betteranimeio v16.7 (https://betteranime.io). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "B",
         "hosts": [
           "betteranime.io"
@@ -5197,7 +4945,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.dattebayobr v16.3 (https://www.dattebayo-br.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "D",
         "hosts": [
           "www.dattebayo-br.com"
@@ -5218,7 +4966,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.donghuanosekai v16.6 (https://donghuanosekai.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "D",
         "hosts": [
           "donghuanosekai.com"
@@ -5239,7 +4987,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.funanimetv v16.4 (https://betterclass.click). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "F",
         "hosts": [
           "betterclass.click"
@@ -5260,7 +5008,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.goyabu v16.10 (https://goyabu.io). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "G",
         "hosts": [
           "goyabu.io"
@@ -5282,7 +5030,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.meusanimes v16.4 (https://meusanimes.blog). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "meusanimes.blog"
@@ -5304,7 +5052,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.muitohentai v16.4 (https://www.muitohentai.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "M",
         "hosts": [
           "www.muitohentai.com"
@@ -5326,7 +5074,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.pifansubs v16.40 (https://pifansubs.club). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "P",
         "hosts": [
           "pifansubs.club"
@@ -5348,7 +5096,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.smartanimes v16.13 (https://smartanimes.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "smartanimes.net"
@@ -5370,7 +5118,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.pt.sushianimes v16.5 (https://sushianimes.com.br). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "S",
         "hosts": [
           "sushianimes.com.br"
@@ -5392,7 +5140,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.animego v16.4 (https://animego.studio). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animego.studio"
@@ -5413,7 +5161,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.animelib v16.22 (https://animelib.org/ru). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animelib.org"
@@ -5435,7 +5183,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.animevost v16.13 (https://animevost.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animevost.org",
@@ -5457,7 +5205,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.jutsu v16.5 (https://jutsu.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "J",
         "hosts": [
           "jutsu.tv"
@@ -5478,7 +5226,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.rezka v16.3 (https://hdrezka.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hdrezka.me"
@@ -5499,7 +5247,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.ru.yummyanime v16.7 (https://ru.yummyani.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "Y",
         "hosts": [
           "ru.yummyani.me"
@@ -5520,7 +5268,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.sr.animebalkan v16.24 (https://animebalkan.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animebalkan.org"
@@ -5541,7 +5289,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.sr.animesrbija v16.27 (https://www.animesrbija.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "www.animesrbija.com"
@@ -5562,7 +5310,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.tr.animeler v16.42 (https://animeler.pw). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "animeler.pw"
@@ -5583,7 +5331,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.tr.anizm v16.53 (https://anizm.net). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "anizm.net"
@@ -5604,7 +5352,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.tr.asyaanimeleri v16.33 (https://asyaanimeleri.top). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "A",
         "hosts": [
           "asyaanimeleri.top"
@@ -5625,7 +5373,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.tr.tranimeci v16.13 (https://tranimaci.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "T",
         "hosts": [
           "tranimaci.com"
@@ -5646,7 +5394,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.uk.uakino v16.8 (https://uakino.best). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "U",
         "hosts": [
           "uakino.best"
@@ -5667,7 +5415,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.uk.ufdub v16.3 (https://ufdub.com/anime). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "U",
         "hosts": [
           "ufdub.com"
@@ -5688,7 +5436,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.cycity v16.5 (https://www.cycani.org). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "C",
         "hosts": [
           "www.cycani.org"
@@ -5709,7 +5457,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.hanime1 v16.9 (https://hanime1.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "H",
         "hosts": [
           "hanime1.me"
@@ -5731,7 +5479,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.iyf v16.3 (https://www.iyf.tv). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "I",
         "hosts": [
           "www.iyf.tv"
@@ -5752,7 +5500,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.nivod v16.3 (https://www.nivod.cc). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "N",
         "hosts": [
           "www.nivod.cc"
@@ -5773,7 +5521,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.xfani v16.10 (https://anime.xifanacg.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "X",
         "hosts": [
           "anime.xifanacg.com"
@@ -5794,7 +5542,7 @@
           "anime"
         ],
         "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.zh.xiaoxintv v16.4 (https://ibaotv.com). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "author": "Abenezer Fekadu",
         "icon": "X",
         "hosts": [
           "ibaotv.com"

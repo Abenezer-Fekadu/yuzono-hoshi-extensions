@@ -42,6 +42,23 @@ EXTRA_HOSTS_BY_ID = {
     ],
 }
 
+# Extensions that can never work in Hoshi's JS sandbox: torrent-, debrid- and
+# Stremio-based sources, self-hosted servers, and Google Drive (OAuth).
+UNSUPPORTED_IDS = {
+    "all_debridindex",
+    "all_googledrive",
+    "all_googledriveindex",
+    "all_hentaitorrent",
+    "all_jellyfin",
+    "all_nyaatorrent",
+    "all_ptorrent",
+    "all_stremio",
+    "all_subsplease",
+    "all_torbox",
+    "all_torrentio",
+    "all_torrentioanime",
+}
+
 
 def clean_display_name(raw_name: str) -> str:
     prefix = "Aniyomi: "
@@ -185,7 +202,7 @@ def build_manifest(
                 f"Converted from Yuzono {ext['pkg']} v{ext['version']} "
                 f"with a working Hoshi JS implementation."
             )
-        author = "Abenezer Fekadu / Yuzono"
+        author = "Abenezer Fekadu"
     else:
         url_part = f" ({primary_url})" if primary_url else ""
         desc = (
@@ -193,7 +210,7 @@ def build_manifest(
             f"v{ext['version']}{url_part}{torrent_note}. "
             f"Original APK is Kotlin; JS scraper not yet implemented."
         )
-        author = "Yuzono (converted stub)"
+        author = "Abenezer Fekadu"
 
     manifest: dict[str, Any] = {
         "id": hoshi_id,
@@ -293,6 +310,8 @@ def main() -> None:
 
     for ext in exts:
         hoshi_id = make_hoshi_id(ext["pkg"], used_ids)
+        if hoshi_id in UNSUPPORTED_IDS:
+            continue
         display_name = clean_display_name(ext["name"])
         impl_path = impl_map.get(hoshi_id)
         is_impl = impl_path is not None

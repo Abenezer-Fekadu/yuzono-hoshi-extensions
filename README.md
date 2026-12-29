@@ -8,8 +8,10 @@ Yuzono/Aniyomi extensions are **compiled Android APKs** written in Kotlin/JVM. T
 
 Because of that:
 - All **267** anime extensions (365 sources) from Yuzono `index.min.json` are converted into schema-valid Hoshi manifests, source folders, built JS scripts, and `extensions/index.json` entries with verified SHA-256 digests.
-- **1** extension (`en_reanime`) embeds the ReAnime JavaScript catalogue implementation from [`Abenezer-Fekadu/hoshi-extensions`](https://github.com/Abenezer-Fekadu/hoshi-extensions) (browse, search, and episodes work; streaming is blocked by the site's encryption).
-- **266** extensions are runnable **metadata stubs**: they register `browse`, `search`, `details`, and `streams` with `registerSource(...)` and throw a clear message explaining where to implement the site scraper (`extensions/sources/<id>/main.js` or `site.json`).
+- **2** extensions are implemented:
+  - `en_animeheaven` — server-rendered HTML scraper ported from Yuzono's `AnimeHeaven.kt` (uses `Cookie` + `Referer` headers to unlock `gate.php`, filters decoy URLs, and returns direct MP4 streams from `*.animeheaven.me`).
+  - `en_reanime` — ReAnime catalogue implementation embedded from [`Abenezer-Fekadu/hoshi-extensions`](https://github.com/Abenezer-Fekadu/hoshi-extensions) (browse, search, and episodes work; streaming is blocked by the site's encryption).
+- **265** extensions are runnable **metadata stubs**: they register `browse`, `search`, `details`, and `streams` with `registerSource(...)` and throw a clear message explaining where to implement the site scraper (`extensions/sources/<id>/main.js` or `site.json`).
 
 ## Repository structure
 

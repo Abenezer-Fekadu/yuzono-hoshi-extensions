@@ -1753,16 +1753,17 @@
         "types": [
           "anime"
         ],
-        "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animeheaven v16.2 (https://animeheaven.me). Original APK is Kotlin; JS scraper not yet implemented.",
-        "author": "Yuzono (converted stub)",
+        "description": "Anime from AnimeHeaven (https://animeheaven.me). Converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animeheaven v16.2 with a working Hoshi JS implementation.",
+        "author": "Abenezer Fekadu / Yuzono",
         "icon": "A",
         "hosts": [
-          "animeheaven.me"
+          "animeheaven.me",
+          "*.animeheaven.me"
         ],
         "minRequestIntervalMs": 500
       },
       "script": "built/en_animeheaven.js",
-      "sha256": "9f279a23f5f39bafac7f1952bf5485e2c53e667a554f30621d659136c02a0151"
+      "sha256": "e8965c4ba32dbe2c85d57ba2a4a6edf6562b5fcab988aa42a6d906bb601fc6b9"
     },
     {
       "manifest": {
@@ -2915,7 +2916,7 @@
           "anime"
         ],
         "description": "Anime catalogue from Re:ANIME (https://reanime.cz). Converted from Yuzono eu.kanade.tachiyomi.animeextension.en.reanime v16.24 with the Hoshi JS implementation from hoshi-extensions. Browse, search and find episodes; streaming is blocked by the site's encryption.",
-        "author": "Abenezer Fekadu / Yuzono metadata",
+        "author": "Abenezer Fekadu / Yuzono",
         "icon": "R",
         "hosts": [
           "reanime.cz",

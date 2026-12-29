@@ -28,13 +28,19 @@ DEFAULT_REPO_NAME = "Yuzono Anime (Hoshi format)"
 LANG_CODE_RE = re.compile(r"^[a-z]{2,3}(-[a-z0-9]+)?$")
 ID_RE = re.compile(r"^[a-z][a-z0-9_]*$")
 
-# Extra hosts required by the ReAnime Hoshi implementation.
-REANIME_EXTRA_HOSTS = [
-    "reanime.cz",
-    "*.reanime.cz",
-    "s4.anilist.co",
-    "image.tmdb.org",
-]
+# Extra CDN/API hosts required by implemented Hoshi extensions.
+EXTRA_HOSTS_BY_ID = {
+    "en_reanime": [
+        "reanime.cz",
+        "*.reanime.cz",
+        "s4.anilist.co",
+        "image.tmdb.org",
+    ],
+    "en_animeheaven": [
+        "animeheaven.me",
+        "*.animeheaven.me",
+    ],
+}
 
 
 def clean_display_name(raw_name: str) -> str:
@@ -166,13 +172,20 @@ def build_manifest(
     primary_url = next((s["baseUrl"] for s in sources if s.get("baseUrl")), "")
     torrent_note = " (torrent-based source in Aniyomi)" if ext.get("torrent") else ""
     if is_implemented:
-        desc = (
-            f"Anime catalogue from {display_name} ({primary_url}). "
-            f"Converted from Yuzono {ext['pkg']} v{ext['version']} "
-            f"with the Hoshi JS implementation from hoshi-extensions. "
-            f"Browse, search and find episodes; streaming is blocked by the site's encryption."
-        )
-        author = "Abenezer Fekadu / Yuzono metadata"
+        if hoshi_id == "en_reanime":
+            desc = (
+                f"Anime catalogue from {display_name} ({primary_url}). "
+                f"Converted from Yuzono {ext['pkg']} v{ext['version']} "
+                f"with the Hoshi JS implementation from hoshi-extensions. "
+                f"Browse, search and find episodes; streaming is blocked by the site's encryption."
+            )
+        else:
+            desc = (
+                f"Anime from {display_name} ({primary_url}). "
+                f"Converted from Yuzono {ext['pkg']} v{ext['version']} "
+                f"with a working Hoshi JS implementation."
+            )
+        author = "Abenezer Fekadu / Yuzono"
     else:
         url_part = f" ({primary_url})" if primary_url else ""
         desc = (
@@ -284,7 +297,7 @@ def main() -> None:
         impl_path = impl_map.get(hoshi_id)
         is_impl = impl_path is not None
 
-        extra_hosts = REANIME_EXTRA_HOSTS if hoshi_id == "en_reanime" and is_impl else None
+        extra_hosts = EXTRA_HOSTS_BY_ID.get(hoshi_id) if is_impl else None
         manifest = build_manifest(
             ext,
             hoshi_id,

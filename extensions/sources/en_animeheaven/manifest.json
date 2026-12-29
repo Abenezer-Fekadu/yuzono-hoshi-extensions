@@ -8,11 +8,12 @@
   "types": [
     "anime"
   ],
-  "description": "Metadata stub converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animeheaven v16.2 (https://animeheaven.me). Original APK is Kotlin; JS scraper not yet implemented.",
-  "author": "Yuzono (converted stub)",
+  "description": "Anime from AnimeHeaven (https://animeheaven.me). Converted from Yuzono eu.kanade.tachiyomi.animeextension.en.animeheaven v16.2 with a working Hoshi JS implementation.",
+  "author": "Abenezer Fekadu / Yuzono",
   "icon": "A",
   "hosts": [
-    "animeheaven.me"
+    "animeheaven.me",
+    "*.animeheaven.me"
   ],
   "minRequestIntervalMs": 500
 }
